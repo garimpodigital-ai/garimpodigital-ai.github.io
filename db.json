@@ -1,6 +1,6 @@
 {
   "_aviso": "OFERTAS REAIS Shopee, verificadas em 2026-12-05. Somente produtos com link de afiliado enviado pelo Eduardo no chat (link curto s.shopee.com.br, utm_medium=affiliates na URL final). Produtos sem link de afiliado enviado foram removidos em 2026-12-05 22:15 -03 a pedido do Eduardo. Preços conferidos na hora da postagem; preço de Shopee muda rápido. shp-019 (GameSir T4 Nova Lite) adicionado em 2026-12-06, verificado na pagina da Shopee, link de afiliado enviado pelo Eduardo. shp-020 (Mouse Attack Shark X11) adicionado em 2026-12-06, verificado na pagina da Shopee, link de afiliado enviado pelo Eduardo.",
-  "atualizado_em": "2026-12-06T15:27:00-03:00",
+  "atualizado_em": "2026-12-06T19:50:00-03:00",
   "nicho": "Tech até R$ 10.000",
   "produtos": [
     {
@@ -37,7 +37,9 @@
       "imagem": "https://down-br.img.susercontent.com/file/cn-11134207-7r98o-lv8hooc3w80k54",
       "link_afiliado": "https://s.shopee.com.br/3qPEvnqlTl",
       "descricao_curta": "Mouse sem fio Attack Shark X11, três modos, 22000DPI, RGB recarregável.",
-      "seo_title": "Mouse Attack Shark X11 Sem Fio - Garimpo Digital AI"
+      "seo_title": "Mouse Attack Shark X11 Sem Fio - Garimpo Digital AI",
+      "video_url": "https://mms.vod.susercontent.com/api/v4/11110166/mms/sg-11110166-6va2p-mm1rfs17iwi765.default.mp4",
+      "video_duracao_seg": 44
     },
     {
       "id": "shp-019",
@@ -55,7 +57,9 @@
       "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mg-mq36yggsrlz5a9",
       "link_afiliado": "https://s.shopee.com.br/70MGfH2UJE",
       "descricao_curta": "Controle sem fio com Hall Effect para PC, Switch, celular e Steam.",
-      "seo_title": "Controle GameSir T4 Nova Lite - Garimpo Digital AI"
+      "seo_title": "Controle GameSir T4 Nova Lite - Garimpo Digital AI",
+      "video_url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x7-mp0i1qyex34362.default.mp4",
+      "video_duracao_seg": 37
     },
     {
       "avaliacoes": 1100,
