@@ -59,6 +59,14 @@ function cardHTML(p) {
   var discount = Number(p.desconto_pct || 0);
   var badge = discount > 0 ? '<span class="badge">-' + discount + '% OFF</span>' : '';
   var stock = p.em_estoque ? '' : '<span class="badge stock-out">Esgotado</span>';
+  /* No reviews yet: never show "⭐ 4.9 (0 avaliações)" — it reads as a contradiction. */
+  var reviews = Number(p.avaliacoes || 0);
+  var ratingText = reviews > 0
+    ? '⭐ ' + esc(p.rating) + ' (' + fmtCount(reviews) + ' avaliações)'
+    : 'Sem avaliações ainda';
+  /* No real discount: never strike a "preço antigo" equal to the current price. */
+  var oldPrice = (Number(p.preco_antigo || 0) > Number(p.preco || 0))
+    ? '<s>' + brl(p.preco_antigo) + '</s>' : '';
   return '' +
     '<article class="card" data-id="' + esc(p.id) + '">' +
       '<a href="' + esc(productUrl(p)) + '" class="thumb" data-select-item="' + esc(p.id) + '" aria-label="' + esc(p.nome) + '">' +
@@ -67,8 +75,8 @@ function cardHTML(p) {
       '</a>' +
       '<div class="body">' +
         '<h3><a href="' + esc(productUrl(p)) + '" data-select-item="' + esc(p.id) + '" style="color:inherit;text-decoration:none">' + esc(p.nome) + '</a></h3>' +
-        '<div class="mkt">' + esc(p.marketplace) + ' · ⭐ ' + esc(p.rating) + ' (' + fmtCount(p.avaliacoes) + ' avaliações)</div>' +
-        '<div class="price"><s>' + brl(p.preco_antigo) + '</s><strong>' + brl(p.preco) + '</strong></div>' +
+        '<div class="mkt">' + esc(p.marketplace) + ' · ' + ratingText + '</div>' +
+        '<div class="price">' + oldPrice + '<strong>' + brl(p.preco) + '</strong></div>' +
         '<a class="btn" href="' + esc(p.link_afiliado) + '" target="_blank" rel="noopener sponsored" data-begin-checkout="' + esc(p.id) + '">VER OFERTA</a>' +
       '</div>' +
     '</article>';

@@ -96,7 +96,7 @@
     var canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute('href', pageUrl);
 
-    // JSON-LD Product.
+    // JSON-LD Product. AggregateRating only when there is at least one review.
     var ld = {
       '@context': 'https://schema.org',
       '@type': 'Product',
@@ -105,7 +105,6 @@
       description: p.descricao_curta || p.nome,
       sku: p.id,
       brand: { '@type': 'Brand', name: p.marketplace },
-      aggregateRating: { '@type': 'AggregateRating', ratingValue: String(p.rating), reviewCount: String(p.avaliacoes) },
       offers: {
         '@type': 'Offer',
         url: p.link_afiliado,
@@ -114,6 +113,9 @@
         availability: p.em_estoque ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock'
       }
     };
+    if (Number(p.avaliacoes || 0) > 0) {
+      ld.aggregateRating = { '@type': 'AggregateRating', ratingValue: String(p.rating), reviewCount: String(p.avaliacoes) };
+    }
     document.getElementById('jsonld').textContent = JSON.stringify(ld);
 
     // Video: only if db.json has a video_url for this product (none do today).
@@ -142,9 +144,12 @@
         '<div class="detail-info">' +
           (discount > 0 ? '<span class="badge" style="position:static">-' + discount + '% OFF</span>' : '') +
           '<h1>' + esc(p.nome) + '</h1>' +
-          '<p class="rating">⭐ ' + esc(p.rating) + ' · ' + fmtCount(p.avaliacoes) + ' avaliações · ' + esc(p.marketplace) + ' · ' + esc(p.categoria) + '</p>' +
+          '<p class="rating">' + (Number(p.avaliacoes || 0) > 0
+            ? '⭐ ' + esc(p.rating) + ' · ' + fmtCount(p.avaliacoes) + ' avaliações'
+            : 'Sem avaliações ainda') + ' · ' + esc(p.marketplace) + ' · ' + esc(p.categoria) + '</p>' +
           '<p class="desc">' + esc(p.descricao_curta || '') + '</p>' +
-          '<div class="price"><s>' + brl(p.preco_antigo) + '</s><strong>' + brl(p.preco) + '</strong></div>' +
+          '<div class="price">' + (Number(p.preco_antigo || 0) > Number(p.preco || 0)
+            ? '<s>' + brl(p.preco_antigo) + '</s>' : '') + '<strong>' + brl(p.preco) + '</strong></div>' +
           (discount > 0 ? '<p class="note">Você economiza ' + brl(p.preco_antigo - p.preco) + ' em relação ao preço antigo.</p>' : '') +
           '<p class="stock ' + stockClass + '">' + stockText + '</p>' +
           '<ul class="meta-list">' +
