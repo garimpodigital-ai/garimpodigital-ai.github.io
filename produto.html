@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produto — Garimpo Digital AI</title>
+<meta name="description" content="Oferta garimpada na Shopee com preço verificado. Garimpo Digital AI — Tech até R$ 300.">
+<link rel="canonical" href="https://garimpodigital-ai.github.io/produto.html">
+<meta property="og:title" content="Produto — Garimpo Digital AI">
+<meta property="og:description" content="Oferta garimpada na Shopee com preço verificado. Garimpo Digital AI.">
+<meta property="og:type" content="product">
+<meta property="og:url" content="https://garimpodigital-ai.github.io/produto.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Produto — Garimpo Digital AI">
+<meta name="twitter:description" content="Oferta garimpada na Shopee com preço verificado.">
+<script type="application/ld+json" id="jsonld">{"@context":"https://schema.org","@type":"Product","name":"Garimpo Digital AI","description":"Oferta garimpada na Shopee.","offers":{"@type":"Offer","priceCurrency":"BRL","price":"0","availability":"https://schema.org/InStock"}}</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+<!-- End Google Tag Manager -->
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<!-- Meta Pixel: replace 000000000000000 with your Pixel ID -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','000000000000000');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=000000000000000&amp;ev=PageView&amp;noscript=1" alt=""></noscript>
+<!-- End Meta Pixel -->
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Garimpo <span>Digital AI</span></a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="lista.html">Todas as ofertas</a>
+      <a href="https://www.instagram.com/garimpodigital_ai" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app">
+  <p class="lead">Carregando produto…</p>
+</main>
+
+<footer class="site-footer">
+  <p><strong>Garimpo Digital AI</strong> — Ofertas Tech até R$ 300 na Shopee.</p>
+  <p>Este site contém links de afiliado. Podemos receber comissão sem custo extra para você. Preços e estoque podem mudar — confira no marketplace antes de comprar.</p>
+  <p><a href="https://www.instagram.com/garimpodigital_ai" target="_blank" rel="noopener">Instagram @garimpodigital_ai</a> · <a href="https://garimpodigital-ai.github.io/">garimpodigital-ai.github.io</a></p>
+</footer>
+
+<script src="assets/js/site.js"></script>
+<script>
+(function () {
+  var app = document.getElementById('app');
+  var params = new URLSearchParams(location.search);
+  var id = params.get('id');
+
+  function notFound() {
+    document.title = 'Produto não encontrado — Garimpo Digital AI';
+    app.innerHTML =
+      '<div class="error-box"><h2>Produto não encontrado</h2>' +
+      '<p>Esse produto não existe ou o link está incompleto.</p>' +
+      '<a class="btn" href="lista.html">Ver todas as ofertas</a></div>';
+  }
+
+  if (!id) { notFound(); return; }
+
+  loadDB().then(function (db) {
+    var produtos = db.produtos || [];
+    var p = produtos.find(function (x) { return x.id === id; });
+    if (!p) { notFound(); return; }
+
+    var pageUrl = siteProductUrl(p);
+    var discount = Number(p.desconto_pct || 0);
+    var stockText = p.em_estoque ? 'Em estoque' : 'Esgotado';
+    var stockClass = p.em_estoque ? 'in' : 'out';
+    var shareText = p.nome + ' por ' + brl(p.preco) + ' — Garimpo Digital AI';
+    var encUrl = encodeURIComponent(pageUrl);
+    var encText = encodeURIComponent(shareText);
+
+    // SEO: title / OG / canonical, dynamic from the product.
+    var seoTitle = p.seo_title || p.nome;
+    document.title = seoTitle + ' — Garimpo Digital AI';
+    function setMeta(prop, content) {
+      var el = document.querySelector('meta[property="' + prop + '"], meta[name="' + prop + '"]');
+      if (el) el.setAttribute('content', content);
+    }
+    setMeta('og:title', seoTitle);
+    setMeta('og:description', p.descricao_curta || p.nome);
+    setMeta('og:url', pageUrl);
+    setMeta('twitter:title', seoTitle);
+    setMeta('twitter:description', p.descricao_curta || p.nome);
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute('href', pageUrl);
+
+    // JSON-LD Product.
+    var ld = {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: p.nome,
+      image: p.imagem,
+      description: p.descricao_curta || p.nome,
+      sku: p.id,
+      brand: { '@type': 'Brand', name: p.marketplace },
+      aggregateRating: { '@type': 'AggregateRating', ratingValue: String(p.rating), reviewCount: String(p.avaliacoes) },
+      offers: {
+        '@type': 'Offer',
+        url: p.link_afiliado,
+        priceCurrency: 'BRL',
+        price: String(p.preco),
+        availability: p.em_estoque ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock'
+      }
+    };
+    document.getElementById('jsonld').textContent = JSON.stringify(ld);
+
+    // Video: only if db.json has a video_url for this product (none do today).
+    var videoHTML;
+    if (p.video_url) {
+      videoHTML = '<section><h2>Vídeo do produto</h2><div class="video-box">' +
+        '<video controls preload="metadata" src="' + esc(p.video_url) + '"></video></div></section>';
+    } else {
+      videoHTML = '<section><h2>Fotos e vídeo</h2><div class="video-box">' +
+        '<p>As fotos e o vídeo deste produto estão na página da Shopee.</p>' +
+        '<p style="margin:12px 0"><a class="btn" href="' + esc(p.link_afiliado) + '" target="_blank" rel="noopener sponsored" data-begin-checkout="' + esc(p.id) + '">Ver fotos e vídeo no Shopee</a></p>' +
+        '</div></section>';
+    }
+
+    // Related products: same category, exclude current, max 4.
+    var related = produtos.filter(function (x) { return x.categoria === p.categoria && x.id !== p.id; }).slice(0, 4);
+
+    app.innerHTML =
+      '<nav class="breadcrumb" aria-label="Você está aqui"><a href="index.html">Início</a> / <a href="lista.html">Todas as ofertas</a> / ' + esc(p.nome) + '</nav>' +
+      '<div class="detail">' +
+        '<div class="gallery">' +
+          '<img class="main-photo" id="main-photo" src="' + esc(p.imagem) + '" alt="' + esc(p.nome) + '">' +
+          '<div class="thumbs"><img class="active" src="' + esc(p.imagem) + '" alt="Foto do produto: ' + esc(p.nome) + '"></div>' +
+          '<p class="note" style="padding:0 12px 12px">Foto oficial do anúncio na Shopee. Não há outras fotos cadastradas para este produto.</p>' +
+        '</div>' +
+        '<div class="detail-info">' +
+          (discount > 0 ? '<span class="badge" style="position:static">-' + discount + '% OFF</span>' : '') +
+          '<h1>' + esc(p.nome) + '</h1>' +
+          '<p class="rating">⭐ ' + esc(p.rating) + ' · ' + fmtCount(p.avaliacoes) + ' avaliações · ' + esc(p.marketplace) + ' · ' + esc(p.categoria) + '</p>' +
+          '<p class="desc">' + esc(p.descricao_curta || '') + '</p>' +
+          '<div class="price"><s>' + brl(p.preco_antigo) + '</s><strong>' + brl(p.preco) + '</strong></div>' +
+          (discount > 0 ? '<p class="note">Você economiza ' + brl(p.preco_antigo - p.preco) + ' em relação ao preço antigo.</p>' : '') +
+          '<p class="stock ' + stockClass + '">' + stockText + '</p>' +
+          '<ul class="meta-list">' +
+            '<li><strong>Marketplace:</strong> ' + esc(p.marketplace) + '</li>' +
+            '<li><strong>Categoria:</strong> ' + esc(p.categoria) + '</li>' +
+            '<li><strong>Código / SKU:</strong> ' + esc(p.id) + ' · ' + esc(p.slug) + '</li>' +
+          '</ul>' +
+          '<a class="btn btn-block" href="' + esc(p.link_afiliado) + '" target="_blank" rel="noopener sponsored" data-begin-checkout="' + esc(p.id) + '">VER OFERTA NA SHOPEE</a>' +
+          '<p class="note">Você será redirecionado para a Shopee para concluir a compra.</p>' +
+          '<h2 style="margin-top:20px;font-size:18px">Compartilhar</h2>' +
+          '<div class="share">' +
+            '<a href="https://wa.me/?text=' + encText + '%20' + encUrl + '" target="_blank" rel="noopener" data-share="whatsapp">WhatsApp</a>' +
+            '<a href="https://t.me/share/url?url=' + encUrl + '&amp;text=' + encText + '" target="_blank" rel="noopener" data-share="telegram">Telegram</a>' +
+            '<a href="https://twitter.com/intent/tweet?text=' + encText + '&amp;url=' + encUrl + '" target="_blank" rel="noopener" data-share="x">X</a>' +
+            '<a href="https://www.facebook.com/sharer/sharer.php?u=' + encUrl + '" target="_blank" rel="noopener" data-share="facebook">Facebook</a>' +
+            '<button type="button" id="copy-link">Copiar link</button>' +
+            '<button type="button" id="native-share" style="display:none">Compartilhar</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      videoHTML +
+      (related.length ? '<section><h2>Você também pode gostar</h2><div class="grid" id="related"></div></section>' : '');
+
+    if (related.length) renderGrid(document.getElementById('related'), related);
+
+    // Share handlers.
+    document.getElementById('copy-link').addEventListener('click', function () {
+      trackEvent('share', { method: 'copy_link', item_id: p.id });
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(pageUrl).then(function () {
+          alert('Link copiado!');
+        }, function () { window.prompt('Copie o link:', pageUrl); });
+      } else {
+        window.prompt('Copie o link:', pageUrl);
+      }
+    });
+    if (navigator.share) {
+      var ns = document.getElementById('native-share');
+      ns.style.display = '';
+      ns.addEventListener('click', function () {
+        trackEvent('share', { method: 'native', item_id: p.id });
+        navigator.share({ title: p.nome, text: shareText, url: pageUrl }).catch(function () {});
+      });
+    }
+    app.querySelectorAll('[data-share]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        trackEvent('share', { method: a.getAttribute('data-share'), item_id: p.id });
+      });
+    });
+
+    trackEvent('view_item', { item_id: p.id, item_name: p.nome, price: p.preco, currency: 'BRL' });
+    trackEvent('page_view', { page: 'produto', item_id: p.id });
+  }).catch(function (e) {
+    showError(app, e.message);
+  });
+})();
+</script>
+</body>
+</html>
