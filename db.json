@@ -1,7 +1,7 @@
 {
-  "_aviso": "OFERTAS REAIS Shopee, verificadas em 2026-12-05. Somente produtos com link de afiliado enviado pelo Eduardo no chat (link curto s.shopee.com.br, utm_medium=affiliates na URL final). Produtos sem link de afiliado enviado foram removidos em 2026-12-05 22:15 -03 a pedido do Eduardo. Preços conferidos na hora da postagem; preço de Shopee muda rápido.",
-  "atualizado_em": "2026-12-05T22:15:00-03:00",
-  "nicho": "Tech até R$ 300",
+  "_aviso": "OFERTAS REAIS Shopee, verificadas em 2026-12-05. Somente produtos com link de afiliado enviado pelo Eduardo no chat (link curto s.shopee.com.br, utm_medium=affiliates na URL final). Produtos sem link de afiliado enviado foram removidos em 2026-12-05 22:15 -03 a pedido do Eduardo. Preços conferidos na hora da postagem; preço de Shopee muda rápido. shp-019 (GameSir T4 Nova Lite) adicionado em 2026-12-06, verificado na pagina da Shopee, link de afiliado enviado pelo Eduardo.",
+  "atualizado_em": "2026-12-06T14:52:00-03:00",
+  "nicho": "Tech até R$ 10.000",
   "produtos": [
     {
       "avaliacoes": 1100,
@@ -70,7 +70,7 @@
       "marketplace": "shopee",
       "nome": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
       "preco": 31.99,
-      "preco_antigo": 58.0,
+      "preco_antigo": 58,
       "rating": 4.6,
       "seo_title": "Power Bank Mini 10000mAh - Garimpo Digital AI",
       "slug": "power-bank-mini-10000mah-shopee"
@@ -106,7 +106,7 @@
       "marketplace": "shopee",
       "nome": "Pokemon Pikachu Luz Noturna - Brinquedo Luminoso - Abajur - Luminária Divertida e Noturna Enfeite Lâmpada LED",
       "preco": 31.8,
-      "preco_antigo": 50.0,
+      "preco_antigo": 50,
       "rating": 4.8,
       "seo_title": "Luminária Pikachu Luz Noturna LED - Garimpo Digital AI",
       "slug": "luminaria-pikachu-luz-noturna-led-shopee"
@@ -128,6 +128,24 @@
       "rating": 4.9,
       "seo_title": "Smartwatch Watch Ultra Pro 2 - Garimpo Digital AI",
       "slug": "smartwatch-watch-ultra-pro-2-shopee"
+    },
+    {
+      "id": "shp-019",
+      "nome": "Controle GameSir T4 Nova Lite Sem Fio para PC Switch Android iOS Celular Steam com Hall Effect",
+      "slug": "controle-gamesir-t4-nova-lite-shopee",
+      "categoria": "gamer",
+      "marketplace": "shopee",
+      "preco": 179.55,
+      "preco_antigo": 179.55,
+      "desconto_pct": 0,
+      "rating": 5.0,
+      "avaliacoes": 3900,
+      "em_estoque": true,
+      "destaque_home": true,
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mg-mq36yggsrlz5a9",
+      "link_afiliado": "https://s.shopee.com.br/70MGfH2UJE",
+      "descricao_curta": "Controle sem fio com Hall Effect para PC, Switch, celular e Steam.",
+      "seo_title": "Controle GameSir T4 Nova Lite - Garimpo Digital AI"
     }
   ],
   "site": "Garimpo Digital AI",
