@@ -1,0 +1,36 @@
+name: Deploy GitHub Pages
+# Repo 3 — garimpodigital-ai/garimpodigital-ai.github.io
+# Este é o último repo da cadeia. O DEV empurra o db.json aqui,
+# o push dispara este workflow e o site publica sozinho.
+# ATENÇÃO: no plano gratuito do GitHub, o Pages só funciona se este
+# repo for PÚBLICO. Se quiser ele privado, precisa do GitHub Pro.
+# Os repos 1 e 2 podem ser privados sem problema.
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
