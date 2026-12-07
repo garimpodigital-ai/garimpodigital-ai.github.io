@@ -169,13 +169,32 @@
       return;
     }
     loadMore();
+    checkSentinel();
   }
 
-  if ('IntersectionObserver' in window) {
+  /* O gatilho de scroll só passa a valer depois que a lista existe:
+     se o observador fosse criado antes do db.json carregar, ele
+     dispararia uma vez com a lista vazia e — como o sentinel já
+     nasce dentro da margem de 600px numa tela alta — nunca mais
+     mudaria de estado, e a rolagem não carregaria nada. Foi o que
+     o teste de 2026-12-07 01:50 encontrou; a correção é esta. */
+  var observerStarted = false;
+  function setupObserver() {
+    if (observerStarted || !('IntersectionObserver' in window)) return;
+    observerStarted = true;
     var observer = new IntersectionObserver(function (entries) {
-      if (entries[0].isIntersecting) loadMore();
+      if (entries[0].isIntersecting) checkSentinel();
     }, { rootMargin: '0px 0px 600px 0px' });
     observer.observe(elSentinel);
+  }
+  /* Depois de cada render, completa a tela: se o fim da lista já
+     está perto da viewport (página curta ou filtro com poucos
+     itens), carrega a próxima página na hora, sem esperar rolar. */
+  function checkSentinel() {
+    while (shown < currentList.length &&
+           elSentinel.getBoundingClientRect().top < window.innerHeight + 600) {
+      loadMore();
+    }
   }
   elLoadMore.addEventListener('click', loadMore);
 
@@ -233,6 +252,7 @@
     var catParam = params.get('categoria');
     if (catParam && cats.indexOf(catParam) !== -1) elCat.value = catParam;
     apply();
+    setupObserver();
     trackEvent('view_item_list', { item_count: produtos.length });
     trackEvent('page_view', { page: 'lista' });
   }).catch(function (e) {
