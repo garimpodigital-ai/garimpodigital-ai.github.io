@@ -1,0 +1,4 @@
+# Google AdSense — ads.txt
+# Trocar PUB_ID pelo ID de editor da conta AdSense (ca-pub-XXXXXXXXXXXXXXXX)
+# quando a conta for aprovada. A linha final fica assim:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
