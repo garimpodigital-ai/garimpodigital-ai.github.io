@@ -83,7 +83,16 @@
   <p class="result-count" id="result-count">Carregando ofertas…</p>
   <div class="ad-slot" data-ad="lista-topo"><!-- Google AdSense: colar aqui o código da unidade de anúncio quando a conta for aprovada --></div>
   <div class="grid" id="lista"><div class="skeleton-card" aria-hidden="true"><div class="sk-img"></div><div class="sk-line"></div><div class="sk-line short"></div></div><div class="skeleton-card" aria-hidden="true"><div class="sk-img"></div><div class="sk-line"></div><div class="sk-line short"></div></div><div class="skeleton-card" aria-hidden="true"><div class="sk-img"></div><div class="sk-line"></div><div class="sk-line short"></div></div></div>
+  <!-- Paginação por scroll: o #sentinel dispara a próxima página antes do fim da lista;
+       o botão é o caminho manual (e o fallback sem IntersectionObserver). -->
+  <div id="sentinel" aria-hidden="true"></div>
+  <div class="load-more">
+    <button id="load-more" class="btn btn-secondary" type="button" hidden>Carregar mais ofertas</button>
+    <p id="list-status" class="load-status" aria-live="polite"></p>
+  </div>
 </main>
+
+<button id="back-to-top" class="back-to-top" type="button" aria-label="Voltar ao topo">↑</button>
 
 <footer class="site-footer">
   <p><strong>Garimpo Digital AI</strong> — Ofertas Tech até R$ 10.000 na Shopee.</p>
@@ -103,7 +112,81 @@
   var elSort = document.getElementById('f-sort');
   var elLista = document.getElementById('lista');
   var elCount = document.getElementById('result-count');
+  var elSentinel = document.getElementById('sentinel');
+  var elLoadMore = document.getElementById('load-more');
+  var elStatus = document.getElementById('list-status');
+  var elBackTop = document.getElementById('back-to-top');
   var produtos = [];
+
+  /* Paginação por scroll: 6 ofertas por página. A primeira página
+     renderiza na hora; as seguintes entram quando o #sentinel chega
+     perto da viewport (IntersectionObserver, 600px de margem) ou
+     quando o usuário toca em "Carregar mais ofertas". Trocar um
+     filtro ou a busca zera a paginação (resetList). */
+  var PAGE_SIZE = 6;
+  var currentList = [];
+  var shown = 0;
+  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function updateStatus() {
+    var total = currentList.length;
+    if (total === 0) {
+      elCount.textContent = 'Nenhuma oferta encontrada';
+      elStatus.textContent = '';
+      elLoadMore.hidden = true;
+      return;
+    }
+    if (shown >= total) {
+      elCount.textContent = total + (total === 1 ? ' oferta encontrada' : ' ofertas encontradas');
+      elStatus.textContent = 'Você viu todos os garimpos de hoje. Amanhã tem mais — volta aqui ou segue a gente no Instagram.';
+    } else {
+      elCount.textContent = 'Mostrando ' + shown + ' de ' + total + ' ofertas';
+      elStatus.textContent = '';
+    }
+    elLoadMore.hidden = shown >= total;
+  }
+
+  function loadMore() {
+    var next = currentList.slice(shown, shown + PAGE_SIZE);
+    if (next.length === 0) return;
+    if (shown === 0) {
+      elLista.innerHTML = next.map(cardHTML).join('');
+    } else {
+      elLista.insertAdjacentHTML('beforeend', next.map(cardHTML).join(''));
+      trackEvent('scroll_pagination', { page: Math.ceil(shown / PAGE_SIZE) + 1, shown: shown + next.length });
+    }
+    shown += next.length;
+    updateStatus();
+  }
+
+  function resetList(list) {
+    currentList = list;
+    shown = 0;
+    elLista.innerHTML = '';
+    if (list.length === 0) {
+      elLista.innerHTML = '<div class="empty-box"><h2>Nenhuma oferta encontrada</h2><p>Tente outra busca ou outro filtro.</p></div>';
+      updateStatus();
+      return;
+    }
+    loadMore();
+  }
+
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) loadMore();
+    }, { rootMargin: '0px 0px 600px 0px' });
+    observer.observe(elSentinel);
+  }
+  elLoadMore.addEventListener('click', loadMore);
+
+  /* Voltar ao topo: aparece depois de rolar a lista (a paginação
+     deixa a página longa no celular). */
+  window.addEventListener('scroll', function () {
+    elBackTop.classList.toggle('visible', window.scrollY > 600);
+  }, { passive: true });
+  elBackTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+  });
 
   function fillSelect(el, values) {
     values.forEach(function (v) {
@@ -129,8 +212,7 @@
     if (sort === 'desconto') list.sort(function (a, b) { return (b.desconto_pct || 0) - (a.desconto_pct || 0); });
     if (sort === 'preco') list.sort(function (a, b) { return a.preco - b.preco; });
     if (sort === 'avaliacao') list.sort(function (a, b) { return b.rating - a.rating; });
-    elCount.textContent = list.length + (list.length === 1 ? ' oferta encontrada' : ' ofertas encontradas');
-    renderGrid(elLista, list);
+    resetList(list);
   }
 
   [elBusca, elMkt, elCat, elPreco, elSort].forEach(function (el) {
