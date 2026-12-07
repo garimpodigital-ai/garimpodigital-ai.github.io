@@ -199,6 +199,16 @@ p.lead { color: var(--muted); margin-top: 8px; font-size: 17px; }
 .site-footer a { color: var(--accent); }
 .site-footer p { margin-bottom: 8px; }
 
+/* Páginas institucionais (Sobre, Contato, Privacidade, Termos) */
+.page-content h2 { margin-top: 28px; }
+.page-content p, .page-content li { color: #d1d5db; margin-top: 8px; }
+.page-content ul { margin: 8px 0 8px 20px; }
+.page-content li { margin-top: 4px; }
+
+/* Espaços de anúncio (Google AdSense) — vazios até a conta ser aprovada (ver doc 15) */
+.ad-slot { margin: 24px 0; text-align: center; }
+.ad-slot:empty { display: none; }
+
 /* Loading skeletons: shown while db.json loads, replaced by the real cards. */
 .skeleton-card {
   background: var(--surface); border: 1px solid var(--border);
