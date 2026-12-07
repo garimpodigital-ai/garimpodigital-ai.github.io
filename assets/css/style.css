@@ -1,4 +1,6 @@
-/* Garimpo Digital AI — dark mode only, mobile-first, responsive */
+/* Garimpo Digital AI — dark mode only, mobile-first, responsive.
+   Identidade visual nas cores da Shopee (laranja oficial #EE4D2D,
+   tons da escala SPX), mantendo o fundo escuro. */
 :root {
   color-scheme: dark;
   --bg: #0b0f14;
@@ -7,9 +9,11 @@
   --border: #243447;
   --text: #f3f4f6;
   --muted: #9ca3af;
-  --accent: #22c55e;
-  --accent-dark: #16a34a;
-  --accent-ink: #052e16;
+  --accent: #EE4D2D;
+  --accent-dark: #D44125;
+  --accent-light: #FF7742;
+  --accent-soft: #FFBFA0;
+  --accent-ink: #FFFFFF;
   --danger: #f87171;
   --radius: 16px;
 }
@@ -62,7 +66,7 @@ p.lead { color: var(--muted); margin-top: 8px; font-size: 17px; }
 
 /* Hero */
 .hero {
-  background: linear-gradient(135deg, #111827 0%, #052e16 100%);
+  background: linear-gradient(135deg, #111827 0%, #33130A 100%);
   border: 1px solid var(--border); border-radius: var(--radius);
   padding: 32px 24px; text-align: center;
 }
