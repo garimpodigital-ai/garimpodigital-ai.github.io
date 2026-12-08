@@ -223,6 +223,10 @@ p.lead { color: var(--muted); margin-top: 8px; font-size: 17px; }
 /* Espaços de anúncio (Google AdSense) — vazios até a conta ser aprovada (ver doc 15) */
 .ad-slot { margin: 24px 0; text-align: center; }
 .ad-slot:empty { display: none; }
+/* Slot do header: fica ao lado da logo (regra dura: só rodapé ou header ao lado
+   da logo). Enquanto vazio (só comentário) o :empty acima o esconde — sem impacto
+   no layout nem no CLS. Quando receber a unidade, usar formato responsivo. */
+.ad-slot-header { margin: 0; flex-shrink: 0; }
 
 /* Loading skeletons: shown while db.json loads, replaced by the real cards. */
 .skeleton-card {
