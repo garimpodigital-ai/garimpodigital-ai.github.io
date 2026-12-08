@@ -103,9 +103,11 @@
     // Destaques de hoje: destaque_home=true, max 3.
     var destaques = produtos.filter(function (p) { return p.destaque_home; }).slice(0, 3);
     renderGrid(document.getElementById('destaques'), destaques);
-    // Últimas postadas: shp-011..shp-018, newest first by id descending, max 8.
+    // Últimas postadas: newest first by id descending, max 8.
+    // (Antes filtrava p.id >= 'shp-011' — faixa dos produtos curados
+    // antigos; com a rotação diária da API os ids recomeçam em shp-001
+    // e a seção ficava vazia. Agora mostra o lote do dia.)
     var ultimas = produtos
-      .filter(function (p) { return p.id >= 'shp-011'; })
       .sort(function (a, b) { return b.id.localeCompare(a.id); })
       .slice(0, 8);
     renderGrid(document.getElementById('ultimas'), ultimas);
