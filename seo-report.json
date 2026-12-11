@@ -5,16 +5,16 @@
     {
       "id": "shp-001",
       "antes": {
-        "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
-        "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
-        "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
+        "seo_title": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Strea - Garimpo Digital AI",
+        "slug": "webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam-entrada",
+        "descricao_curta": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
       },
       "depois": {
-        "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
-        "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
-        "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada n...",
-        "categoria": "gamer"
+        "seo_title": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Strea - Garimpo Digital AI",
+        "slug": "webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam-entrada",
+        "descricao_curta": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificad...",
+        "categoria": "tech"
       }
     },
     {
@@ -35,20 +35,35 @@
     {
       "id": "shp-003",
       "antes": {
-        "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
-        "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
-        "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mous - Garimpo Digital AI",
+        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-com-fio-mouse-gamer-sem-fio-mous",
+        "descricao_curta": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Bluetooth — oferta verificada na Shopee, preço no Pix.",
         "categoria": "gamer"
       },
       "depois": {
-        "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
-        "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
-        "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta ver...",
+        "seo_title": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mous - Garimpo Digital AI",
+        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-com-fio-mouse-gamer-sem-fio-mous",
+        "descricao_curta": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Bluetoot...",
         "categoria": "gamer"
       }
     },
     {
       "id": "shp-004",
+      "antes": {
+        "seo_title": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Blue - Garimpo Digital AI",
+        "slug": "h-maston-h007-caixa-de-som-bluetooth-portatil-som-caixa-bluetooth-caixinha-de-so",
+        "descricao_curta": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Bluetooth Caixinha De Som Bluetooth Caixa De Som Bluetooth — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Blue - Garimpo Digital AI",
+        "slug": "h-maston-h007-caixa-de-som-bluetooth-portatil-som-caixa-bluetooth-caixinha-de-so",
+        "descricao_curta": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Bluetooth Caixinha De Som Bluetooth Caixa De Som Bluetooth — ...",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-005",
       "antes": {
         "seo_title": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootoo - Garimpo Digital AI",
         "slug": "hmaston-tn920-caixinha-de-som-bluetooth-caixa-de-som-blootooth-caixa-de-som-blue",
@@ -60,21 +75,6 @@
         "slug": "hmaston-tn920-caixinha-de-som-bluetooth-caixa-de-som-blootooth-caixa-de-som-blue",
         "descricao_curta": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootooth Caixa De Som Bluetooth Portátil Caixa Som Caixa Blueto...",
         "categoria": "tech"
-      }
-    },
-    {
-      "id": "shp-005",
-      "antes": {
-        "seo_title": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fi - Garimpo Digital AI",
-        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-gamer-sem-fio-mouse-sem-fio-reca",
-        "descricao_curta": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
-      },
-      "depois": {
-        "seo_title": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fi - Garimpo Digital AI",
-        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-gamer-sem-fio-mouse-sem-fio-reca",
-        "descricao_curta": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth —...",
-        "categoria": "gamer"
       }
     },
     {
@@ -95,60 +95,60 @@
     {
       "id": "shp-007",
       "antes": {
-        "seo_title": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Blue - Garimpo Digital AI",
-        "slug": "h-maston-h007-caixa-de-som-bluetooth-portatil-som-caixa-bluetooth-caixinha-de-so",
-        "descricao_curta": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Bluetooth Caixinha De Som Bluetooth Caixa De Som Bluetooth — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
+        "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
+        "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam — oferta verificada na Shopee, preço no Pix.",
         "categoria": "tech"
       },
       "depois": {
-        "seo_title": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Blue - Garimpo Digital AI",
-        "slug": "h-maston-h007-caixa-de-som-bluetooth-portatil-som-caixa-bluetooth-caixinha-de-so",
-        "descricao_curta": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Bluetooth Caixinha De Som Bluetooth Caixa De Som Bluetooth — ...",
+        "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
+        "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
+        "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam — ...",
         "categoria": "tech"
       }
     },
     {
       "id": "shp-008",
       "antes": {
-        "seo_title": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mous - Garimpo Digital AI",
-        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-com-fio-mouse-gamer-sem-fio-mous",
-        "descricao_curta": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Bluetooth — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
+        "seo_title": "H'maston TN43 Caixinha De Som Bluetooth Caixa De Som Bluetoo - Garimpo Digital AI",
+        "slug": "h-maston-tn43-caixinha-de-som-bluetooth-caixa-de-som-bluetooth-portatil-caixa-de",
+        "descricao_curta": "H'maston TN43 Caixinha De Som Bluetooth Caixa De Som Bluetooth Portátil Caixa De Som Bluetooth Caixa Som Caixa Bluetooth — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
       },
       "depois": {
-        "seo_title": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mous - Garimpo Digital AI",
-        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-com-fio-mouse-gamer-sem-fio-mous",
-        "descricao_curta": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Bluetoot...",
-        "categoria": "gamer"
+        "seo_title": "H'maston TN43 Caixinha De Som Bluetooth Caixa De Som Bluetoo - Garimpo Digital AI",
+        "slug": "h-maston-tn43-caixinha-de-som-bluetooth-caixa-de-som-bluetooth-portatil-caixa-de",
+        "descricao_curta": "H'maston TN43 Caixinha De Som Bluetooth Caixa De Som Bluetooth Portátil Caixa De Som Bluetooth Caixa Som Caixa Blueto...",
+        "categoria": "tech"
       }
     },
     {
       "id": "shp-009",
       "antes": {
-        "seo_title": "H'MASTON TK03 Teclado Mecânico Com Fio Teclado Computador Co - Garimpo Digital AI",
-        "slug": "h-maston-tk03-teclado-mecanico-com-fio-teclado-computador-com-fio-teclado-gamer-",
-        "descricao_curta": "H'MASTON TK03 Teclado Mecânico Com Fio Teclado Computador Com Fio Teclado Gamer Teclado Mecanico Gamer — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "H'Maston MS11 Mouse Com Fio Para Notebook Mause Gamer Mouse  - Garimpo Digital AI",
+        "slug": "h-maston-ms11-mouse-com-fio-para-notebook-mause-gamer-mouse-gamer-com-fio-mouse-",
+        "descricao_curta": "H'Maston MS11 Mouse Com Fio Para Notebook Mause Gamer Mouse Gamer Com Fio Mouse Ergonomico Mouse Barato Mouse Usb — oferta verificada na Shopee, preço no Pix.",
         "categoria": "gamer"
       },
       "depois": {
-        "seo_title": "H'MASTON TK03 Teclado Mecânico Com Fio Teclado Computador Co - Garimpo Digital AI",
-        "slug": "h-maston-tk03-teclado-mecanico-com-fio-teclado-computador-com-fio-teclado-gamer-",
-        "descricao_curta": "H'MASTON TK03 Teclado Mecânico Com Fio Teclado Computador Com Fio Teclado Gamer Teclado Mecanico Gamer — oferta verif...",
+        "seo_title": "H'Maston MS11 Mouse Com Fio Para Notebook Mause Gamer Mouse  - Garimpo Digital AI",
+        "slug": "h-maston-ms11-mouse-com-fio-para-notebook-mause-gamer-mouse-gamer-com-fio-mouse-",
+        "descricao_curta": "H'Maston MS11 Mouse Com Fio Para Notebook Mause Gamer Mouse Gamer Com Fio Mouse Ergonomico Mouse Barato Mouse Usb — o...",
         "categoria": "gamer"
       }
     },
     {
       "id": "shp-010",
       "antes": {
-        "seo_title": "H'MASTON KB715 Teclado Membrana 100% Teclado Gamer Teclado C - Garimpo Digital AI",
-        "slug": "h-maston-kb715-teclado-membrana-100-teclado-gamer-teclado-computador-teclado-com",
-        "descricao_curta": "H'MASTON KB715 Teclado Membrana 100% Teclado Gamer Teclado Computador Teclado Com Fio Mouse e Teclado e Mouse Com Fio — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem F - Garimpo Digital AI",
+        "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
+        "descricao_curta": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes — oferta verificada na Shopee, preço no Pix.",
         "categoria": "gamer"
       },
       "depois": {
-        "seo_title": "H'MASTON KB715 Teclado Membrana 100% Teclado Gamer Teclado C - Garimpo Digital AI",
-        "slug": "h-maston-kb715-teclado-membrana-100-teclado-gamer-teclado-computador-teclado-com",
-        "descricao_curta": "H'MASTON KB715 Teclado Membrana 100% Teclado Gamer Teclado Computador Teclado Com Fio Mouse e Teclado e Mouse Com Fio...",
+        "seo_title": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem F - Garimpo Digital AI",
+        "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
+        "descricao_curta": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes — ofe...",
         "categoria": "gamer"
       }
     }
