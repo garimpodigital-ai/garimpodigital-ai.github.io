@@ -1,9 +1,24 @@
 {
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "alterados": 10,
   "changes": [
     {
       "id": "shp-001",
+      "antes": {
+        "seo_title": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com F - Garimpo Digital AI",
+        "slug": "i12-tws-branco-fone-xiaomi-de-ouvido-bluetooth-sem-fio-com-fones-estereo-intra-a",
+        "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com F - Garimpo Digital AI",
+        "slug": "i12-tws-branco-fone-xiaomi-de-ouvido-bluetooth-sem-fio-com-fones-estereo-intra-a",
+        "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos — ofe...",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-002",
       "antes": {
         "seo_title": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Strea - Garimpo Digital AI",
         "slug": "webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam-entrada",
@@ -18,7 +33,7 @@
       }
     },
     {
-      "id": "shp-002",
+      "id": "shp-003",
       "antes": {
         "seo_title": "Fone De Ouvido Fone sem Fio Fone Gatinho Led Fone Bluetooth  - Garimpo Digital AI",
         "slug": "fone-de-ouvido-fone-sem-fio-fone-gatinho-led-fone-bluetooth-fone-criancas-fone-g",
@@ -33,37 +48,37 @@
       }
     },
     {
-      "id": "shp-003",
-      "antes": {
-        "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
-        "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
-        "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
-      },
-      "depois": {
-        "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
-        "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
-        "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada n...",
-        "categoria": "gamer"
-      }
-    },
-    {
       "id": "shp-004",
       "antes": {
-        "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
-        "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
-        "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
+        "seo_title": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferênc - Garimpo Digital AI",
+        "slug": "gm-bear-webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam",
+        "descricao_curta": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
       },
       "depois": {
-        "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
-        "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
-        "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta ver...",
-        "categoria": "gamer"
+        "seo_title": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferênc - Garimpo Digital AI",
+        "slug": "gm-bear-webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam",
+        "descricao_curta": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta v...",
+        "categoria": "tech"
       }
     },
     {
       "id": "shp-005",
+      "antes": {
+        "seo_title": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootoo - Garimpo Digital AI",
+        "slug": "hmaston-tn920-caixinha-de-som-bluetooth-caixa-de-som-blootooth-caixa-de-som-blue",
+        "descricao_curta": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootooth Caixa De Som Bluetooth Portátil Caixa Som Caixa Bluetooth — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootoo - Garimpo Digital AI",
+        "slug": "hmaston-tn920-caixinha-de-som-bluetooth-caixa-de-som-blootooth-caixa-de-som-blue",
+        "descricao_curta": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootooth Caixa De Som Bluetooth Portátil Caixa Som Caixa Blueto...",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-006",
       "antes": {
         "seo_title": "H'MASTON AM57 Caixinha De Som Bluetooth Caixa De Som Bluetoo - Garimpo Digital AI",
         "slug": "h-maston-am57-caixinha-de-som-bluetooth-caixa-de-som-bluetooth-portatil-som-caix",
@@ -78,7 +93,7 @@
       }
     },
     {
-      "id": "shp-006",
+      "id": "shp-007",
       "antes": {
         "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
         "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
@@ -93,7 +108,7 @@
       }
     },
     {
-      "id": "shp-007",
+      "id": "shp-008",
       "antes": {
         "seo_title": "fone de ouvido, fone sem fio, fone Bluetooth, fone TWS, fone - Garimpo Digital AI",
         "slug": "fone-de-ouvido-fone-sem-fio-fone-bluetooth-fone-tws-fone-kaidi-kaidi-kd-771-fone",
@@ -108,7 +123,7 @@
       }
     },
     {
-      "id": "shp-008",
+      "id": "shp-009",
       "antes": {
         "seo_title": "🚨LIQUIDAÇÃO⚡Fone de Ouvido Bluetooth Earphone Fone Bluetoot - Garimpo Digital AI",
         "slug": "liquidacao-fone-de-ouvido-bluetooth-earphone-fone-bluetooth-sem-fio-fone-bluetoo",
@@ -123,7 +138,7 @@
       }
     },
     {
-      "id": "shp-009",
+      "id": "shp-010",
       "antes": {
         "seo_title": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem F - Garimpo Digital AI",
         "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
@@ -135,21 +150,6 @@
         "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
         "descricao_curta": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes — ofe...",
         "categoria": "gamer"
-      }
-    },
-    {
-      "id": "shp-010",
-      "antes": {
-        "seo_title": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 An - Garimpo Digital AI",
-        "slug": "jbl-tune-730bt-fone-de-ouvido-bluetooth-branco-nf-1-ano-de-garantia-jbl",
-        "descricao_curta": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 Ano de Garantia JBL — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "tech"
-      },
-      "depois": {
-        "seo_title": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 An - Garimpo Digital AI",
-        "slug": "jbl-tune-730bt-fone-de-ouvido-bluetooth-branco-nf-1-ano-de-garantia-jbl",
-        "descricao_curta": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 Ano de Garantia JBL — oferta verificada na Shopee, preço no...",
-        "categoria": "tech"
       }
     }
   ]
