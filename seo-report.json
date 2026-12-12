@@ -1,9 +1,24 @@
 {
   "data": "2026-12-12",
-  "alterados": 8,
+  "alterados": 10,
   "changes": [
     {
       "id": "shp-001",
+      "antes": {
+        "seo_title": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com F - Garimpo Digital AI",
+        "slug": "i12-tws-branco-fone-xiaomi-de-ouvido-bluetooth-sem-fio-com-fones-estereo-intra-a",
+        "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com F - Garimpo Digital AI",
+        "slug": "i12-tws-branco-fone-xiaomi-de-ouvido-bluetooth-sem-fio-com-fones-estereo-intra-a",
+        "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos — ofe...",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-002",
       "antes": {
         "seo_title": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Strea - Garimpo Digital AI",
         "slug": "webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam-entrada",
@@ -18,7 +33,7 @@
       }
     },
     {
-      "id": "shp-002",
+      "id": "shp-003",
       "antes": {
         "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
         "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
@@ -33,7 +48,7 @@
       }
     },
     {
-      "id": "shp-003",
+      "id": "shp-004",
       "antes": {
         "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
         "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
@@ -48,7 +63,22 @@
       }
     },
     {
-      "id": "shp-004",
+      "id": "shp-005",
+      "antes": {
+        "seo_title": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fi - Garimpo Digital AI",
+        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-gamer-sem-fio-mouse-sem-fio-reca",
+        "descricao_curta": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "gamer"
+      },
+      "depois": {
+        "seo_title": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fi - Garimpo Digital AI",
+        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-gamer-sem-fio-mouse-sem-fio-reca",
+        "descricao_curta": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth —...",
+        "categoria": "gamer"
+      }
+    },
+    {
+      "id": "shp-006",
       "antes": {
         "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
         "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
@@ -63,52 +93,52 @@
       }
     },
     {
-      "id": "shp-005",
+      "id": "shp-007",
       "antes": {
-        "seo_title": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem F - Garimpo Digital AI",
-        "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
-        "descricao_curta": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
-      },
-      "depois": {
-        "seo_title": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem F - Garimpo Digital AI",
-        "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
-        "descricao_curta": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes — ofe...",
-        "categoria": "gamer"
-      }
-    },
-    {
-      "id": "shp-006",
-      "antes": {
-        "seo_title": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 An - Garimpo Digital AI",
-        "slug": "jbl-tune-730bt-fone-de-ouvido-bluetooth-branco-nf-1-ano-de-garantia-jbl",
-        "descricao_curta": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 Ano de Garantia JBL — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo  - Garimpo Digital AI",
+        "slug": "cabo-usb-c-carregador-celular-2-metros-longo-cumprido-turbo-100w-reforcado-nylon",
+        "descricao_curta": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo 100w Reforçado Nylon USB C Tipo C Dados Rápido Type C USBC — oferta verificada na Shopee, preço no Pix.",
         "categoria": "tech"
       },
       "depois": {
-        "seo_title": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 An - Garimpo Digital AI",
-        "slug": "jbl-tune-730bt-fone-de-ouvido-bluetooth-branco-nf-1-ano-de-garantia-jbl",
-        "descricao_curta": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 Ano de Garantia JBL — oferta verificada na Shopee, preço no...",
+        "seo_title": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo  - Garimpo Digital AI",
+        "slug": "cabo-usb-c-carregador-celular-2-metros-longo-cumprido-turbo-100w-reforcado-nylon",
+        "descricao_curta": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo 100w Reforçado Nylon USB C Tipo C Dados Rápido Type C USB...",
         "categoria": "tech"
       }
     },
     {
       "id": "shp-008",
       "antes": {
-        "seo_title": "Hub Adaptador 7 portas USB 2.0 USB 3.0  Hub Tipo C 7 Em 1 Us - Garimpo Digital AI",
-        "slug": "hub-adaptador-7-portas-usb-2-0-usb-3-0-hub-tipo-c-7-em-1-usb-3-0-usb-c-entrada-u",
-        "descricao_curta": "Hub Adaptador 7 portas USB 2.0 USB 3.0  Hub Tipo C 7 Em 1 Usb 3.0 Usb-c Entrada USB-C — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A5 - Garimpo Digital AI",
+        "slug": "cabo-usb-tipo-c-para-tipo-c-cabo-2-metros-duplo-usb-c-a50-a51-a53-a54-a70-a71-a7",
+        "descricao_curta": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A51 A53 A54 A70 A71 A73 A74 Cabo USB-C USB-C — oferta verificada na Shopee, preço no Pix.",
         "categoria": "tech"
       },
       "depois": {
-        "seo_title": "Hub Adaptador 7 portas USB 2.0 USB 3.0  Hub Tipo C 7 Em 1 Us - Garimpo Digital AI",
-        "slug": "hub-adaptador-7-portas-usb-2-0-usb-3-0-hub-tipo-c-7-em-1-usb-3-0-usb-c-entrada-u",
-        "descricao_curta": "Hub Adaptador 7 portas USB 2.0 USB 3.0  Hub Tipo C 7 Em 1 Usb 3.0 Usb-c Entrada USB-C — oferta verificada na Shopee, ...",
+        "seo_title": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A5 - Garimpo Digital AI",
+        "slug": "cabo-usb-tipo-c-para-tipo-c-cabo-2-metros-duplo-usb-c-a50-a51-a53-a54-a70-a71-a7",
+        "descricao_curta": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A51 A53 A54 A70 A71 A73 A74 Cabo USB-C USB-C — oferta verif...",
         "categoria": "tech"
       }
     },
     {
       "id": "shp-009",
+      "antes": {
+        "seo_title": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouv - Garimpo Digital AI",
+        "slug": "novo-pro-4-fones-de-ouvido-sem-fio-tws-fone-bluetooth-em-ouvido-pro4-para-xiaomi",
+        "descricao_curta": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouvido Pro4 para Xiaomi Lenovo Fones de Ouvido Sem Fio — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouv - Garimpo Digital AI",
+        "slug": "novo-pro-4-fones-de-ouvido-sem-fio-tws-fone-bluetooth-em-ouvido-pro4-para-xiaomi",
+        "descricao_curta": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouvido Pro4 para Xiaomi Lenovo Fones de Ouvido Sem Fio — ofe...",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-010",
       "antes": {
         "seo_title": "Mouse Gamer Razer Deathadder Essential Mouse Com Fio Gaming  - Garimpo Digital AI",
         "slug": "mouse-gamer-razer-deathadder-essential-mouse-com-fio-gaming-6400dpi-sensor-mouse",
