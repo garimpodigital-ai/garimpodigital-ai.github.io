@@ -2,12 +2,35 @@
   "site": "Garimpo Digital AI",
   "site_url": "https://garimpodigital-ai.github.io/",
   "nicho": "Tech até R$ 10.000",
-  "atualizado_em": "2026-12-12T23:26:16.546Z",
-  "_aviso": "Produtos reais das APIs de Afiliados (Shopee productOfferV2, Lomadee, AliExpress, Awin) em 12/12/2026; preços e links das APIs, a verificar na página do produto (QA). Avaliações não informadas pelas APIs (0). Estoque não informado pelas APIs — verificar na página (em_estoque: true é uma assunção, não uma verificação). | DEV validou 10 produtos em 12/12/2026, 20:26:16. Links de afiliado preservados: 0.",
+  "atualizado_em": "2026-12-12T23:57:21.613Z",
+  "_aviso": "Produtos reais das APIs de Afiliados (Shopee productOfferV2, Lomadee, AliExpress, Awin) em 12/12/2026; preços e links das APIs, a verificar na página do produto (QA). Avaliações não informadas pelas APIs (0). Estoque não informado pelas APIs — verificar na página (em_estoque: true é uma assunção, não uma verificação). | DEV validou 10 produtos em 12/12/2026, 20:57:21. Links de afiliado preservados: 0.",
   "tendencias_google_br": [],
   "produtos": [
     {
       "id": "shp-001",
+      "nome": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos",
+      "slug": "i12-tws-branco-fone-xiaomi-de-ouvido-bluetooth-sem-fio-com-fones-estereo-intra-a",
+      "categoria": "tech",
+      "marketplace": "shopee",
+      "preco": 17.99,
+      "preco_antigo": 35.27,
+      "desconto_pct": 49,
+      "rating": 4.7,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": true,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyh-mcq2la26tnggc3",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134201-7rdyh-mcq2la26tnggc3"
+      ],
+      "link_afiliado": "https://s.shopee.com.br/2BH7Cfrbw9",
+      "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com F - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "shp-002",
       "nome": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone",
       "slug": "webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam-entrada",
       "categoria": "tech",
@@ -24,13 +47,13 @@
         "https://cf.shopee.com.br/file/sg-11134201-7ratl-mabme1oxej7i39"
       ],
       "link_afiliado": "https://s.shopee.com.br/5qAREp1NTA",
-      "descricao_curta": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificad...",
+      "descricao_curta": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Strea - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
-      "id": "shp-002",
+      "id": "shp-003",
       "nome": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8",
       "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
       "categoria": "gamer",
@@ -47,13 +70,13 @@
         "https://cf.shopee.com.br/file/br-11134207-820l5-mn3oqkw8uj2c13"
       ],
       "link_afiliado": "https://s.shopee.com.br/LpSC7vWrr",
-      "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada n...",
+      "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
-      "id": "shp-003",
+      "id": "shp-004",
       "nome": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio",
       "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
       "categoria": "gamer",
@@ -64,19 +87,42 @@
       "rating": 5,
       "avaliacoes": 0,
       "em_estoque": true,
-      "destaque_home": true,
+      "destaque_home": false,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms0pc1fu3h8n78",
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820l9-ms0pc1fu3h8n78"
       ],
       "link_afiliado": "https://s.shopee.com.br/1CbnW5b68",
-      "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta ver...",
+      "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
-      "id": "shp-004",
+      "id": "shp-005",
+      "nome": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth",
+      "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-gamer-sem-fio-mouse-sem-fio-reca",
+      "categoria": "gamer",
+      "marketplace": "shopee",
+      "preco": 16.99,
+      "preco_antigo": 51.48,
+      "desconto_pct": 67,
+      "rating": 4.8,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-muxbuspwudj65e",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lm-muxbuspwudj65e"
+      ],
+      "link_afiliado": "https://s.shopee.com.br/5Auhx0h7He",
+      "descricao_curta": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fi - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "shp-006",
       "nome": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam",
       "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
       "categoria": "tech",
@@ -93,105 +139,82 @@
         "https://cf.shopee.com.br/file/br-11134207-7r98o-mbw6l82druc9a5"
       ],
       "link_afiliado": "https://s.shopee.com.br/7fc2vbcLM6",
-      "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam — ...",
+      "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
-      "id": "shp-005",
-      "nome": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes",
-      "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
-      "categoria": "gamer",
-      "marketplace": "shopee",
-      "preco": 69.99,
-      "preco_antigo": 99.99,
-      "desconto_pct": 30,
-      "rating": 4.9,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9zavzfnwbw92b",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-m9zavzfnwbw92b"
-      ],
-      "link_afiliado": "https://s.shopee.com.br/8AYM17A1bu",
-      "descricao_curta": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes — ofe...",
-      "seo_title": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem F - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
-      "id": "shp-006",
-      "nome": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 Ano de Garantia JBL",
-      "slug": "jbl-tune-730bt-fone-de-ouvido-bluetooth-branco-nf-1-ano-de-garantia-jbl",
-      "categoria": "tech",
-      "marketplace": "shopee",
-      "preco": 355,
-      "preco_antigo": 355,
-      "desconto_pct": 0,
-      "rating": 5,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-moh6rckn8rgm69",
-      "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lw-moh6rckn8rgm69"
-      ],
-      "link_afiliado": "https://s.shopee.com.br/6AnGJFYkqI",
-      "descricao_curta": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 Ano de Garantia JBL — oferta verificada na Shopee, preço no...",
-      "seo_title": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 An - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
       "id": "shp-007",
-      "nome": "Fone Intra JBL T310C, Branco, JBLT310CWHT, HARMAN JBL",
-      "slug": "fone-intra-jbl-t310c-branco-jblt310cwht-harman-jbl",
+      "nome": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo 100w Reforçado Nylon USB C Tipo C Dados Rápido Type C USBC",
+      "slug": "cabo-usb-c-carregador-celular-2-metros-longo-cumprido-turbo-100w-reforcado-nylon",
       "categoria": "tech",
       "marketplace": "shopee",
-      "preco": 155,
-      "preco_antigo": 155,
+      "preco": 32.9,
+      "preco_antigo": 32.9,
       "desconto_pct": 0,
       "rating": 5,
       "avaliacoes": 0,
       "em_estoque": true,
       "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820md-mqxv83ynlvyd90",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mqyx81p6a29zd9",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134201-820md-mqxv83ynlvyd90"
+        "https://cf.shopee.com.br/file/br-11134207-820lf-mqyx81p6a29zd9"
       ],
-      "link_afiliado": "https://s.shopee.com.br/qljxRxOA7",
-      "descricao_curta": "Fone Intra JBL T310C, Branco, JBLT310CWHT, HARMAN JBL — oferta verificada na Shopee, preço no Pix.",
-      "seo_title": "Fone Intra JBL T310C, Branco, JBLT310CWHT, HARMAN JBL - Garimpo Digital AI",
+      "link_afiliado": "https://s.shopee.com.br/4B2FGzYs3B",
+      "descricao_curta": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo 100w Reforçado Nylon USB C Tipo C Dados Rápido Type C USBC — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo  - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
       "id": "shp-008",
-      "nome": "Hub Adaptador 7 portas USB 2.0 USB 3.0  Hub Tipo C 7 Em 1 Usb 3.0 Usb-c Entrada USB-C",
-      "slug": "hub-adaptador-7-portas-usb-2-0-usb-3-0-hub-tipo-c-7-em-1-usb-3-0-usb-c-entrada-u",
+      "nome": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A51 A53 A54 A70 A71 A73 A74 Cabo USB-C USB-C",
+      "slug": "cabo-usb-tipo-c-para-tipo-c-cabo-2-metros-duplo-usb-c-a50-a51-a53-a54-a70-a71-a7",
       "categoria": "tech",
       "marketplace": "shopee",
-      "preco": 49.9,
-      "preco_antigo": 49.9,
-      "desconto_pct": 0,
-      "rating": 4.9,
+      "preco": 21.9,
+      "preco_antigo": 35.9,
+      "desconto_pct": 39,
+      "rating": 4.8,
       "avaliacoes": 0,
       "em_estoque": true,
       "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcc78pw3tm1sc9",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd60-m6o7o22ycxt5ca",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-7r98o-mcc78pw3tm1sc9"
+        "https://cf.shopee.com.br/file/sg-11134201-7rd60-m6o7o22ycxt5ca"
       ],
-      "link_afiliado": "https://s.shopee.com.br/6L6joq4fQ0",
-      "descricao_curta": "Hub Adaptador 7 portas USB 2.0 USB 3.0  Hub Tipo C 7 Em 1 Usb 3.0 Usb-c Entrada USB-C — oferta verificada na Shopee, ...",
-      "seo_title": "Hub Adaptador 7 portas USB 2.0 USB 3.0  Hub Tipo C 7 Em 1 Us - Garimpo Digital AI",
+      "link_afiliado": "https://s.shopee.com.br/AKcscKBKIh",
+      "descricao_curta": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A51 A53 A54 A70 A71 A73 A74 Cabo USB-C USB-C — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A5 - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
       "id": "shp-009",
+      "nome": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouvido Pro4 para Xiaomi Lenovo Fones de Ouvido Sem Fio",
+      "slug": "novo-pro-4-fones-de-ouvido-sem-fio-tws-fone-bluetooth-em-ouvido-pro4-para-xiaomi",
+      "categoria": "tech",
+      "marketplace": "shopee",
+      "preco": 45.57,
+      "preco_antigo": 67.01,
+      "desconto_pct": 32,
+      "rating": 4.7,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": false,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134301-7rep3-m229eek18p4s89",
+      "imagens": [
+        "https://cf.shopee.com.br/file/sg-11134301-7rep3-m229eek18p4s89"
+      ],
+      "link_afiliado": "https://s.shopee.com.br/5AumSpZKJJ",
+      "descricao_curta": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouvido Pro4 para Xiaomi Lenovo Fones de Ouvido Sem Fio — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouv - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "shp-010",
       "nome": "Mouse Gamer Razer Deathadder Essential Mouse Com Fio Gaming 6400DPI Sensor  Mouse gamer de alta precisão Mouse ergonômico para jogos Desempenho superior em jogos Design ergonômico clássico Iluminação verde Razer Switches mecânicos duráveis Sensor óptico d",
       "slug": "mouse-gamer-razer-deathadder-essential-mouse-com-fio-gaming-6400dpi-sensor-mouse",
       "categoria": "gamer",
@@ -208,31 +231,8 @@
         "https://cf.shopee.com.br/file/br-11134207-7r98o-lyiv85igxvc5f2"
       ],
       "link_afiliado": "https://s.shopee.com.br/4fyVpmB0o6",
-      "descricao_curta": "Mouse Gamer Razer Deathadder Essential Mouse Com Fio Gaming 6400DPI Sensor  Mouse gamer de alta precisão Mouse ergonô...",
+      "descricao_curta": "Mouse Gamer Razer Deathadder Essential Mouse Com Fio Gaming 6400DPI Sensor  Mouse gamer de alta precisão Mouse ergonômico para jogos Desempenho superior em jogos Design ergonômico clássico Iluminação verde Razer Switches mecânicos duráveis Sensor óptico d — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "Mouse Gamer Razer Deathadder Essential Mouse Com Fio Gaming  - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
-      "id": "shp-010",
-      "nome": "Camera Hd 1080 P Webcam Web Cam Microfone Para Computador",
-      "slug": "camera-hd-1080-p-webcam-web-cam-microfone-para-computador",
-      "categoria": "tech",
-      "marketplace": "shopee",
-      "preco": 84.34,
-      "preco_antigo": 84.34,
-      "desconto_pct": 0,
-      "rating": 0,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134202-825a6-muzabfafzs3r7b",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134202-825a6-muzabfafzs3r7b"
-      ],
-      "link_afiliado": "https://s.shopee.com.br/1qeKSZMD9b",
-      "descricao_curta": "Camera Hd 1080 P Webcam Web Cam Microfone Para Computador — oferta verificada na Shopee, preço no Pix.",
-      "seo_title": "Camera Hd 1080 P Webcam Web Cam Microfone Para Computador - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     }
@@ -265,6 +265,6 @@
       "shp-010"
     ],
     "exclusoes_aplicadas": [],
-    "hash_agregado": "0493632f9917827cd314ee8c5a45d3cfca9df7df5fafafcbc5e329daad8a8796"
+    "hash_agregado": "32b58c20304af5f1f26bd1e71852f3f7035ebf1d7ace68362441f62b60a51a9c"
   }
 }
