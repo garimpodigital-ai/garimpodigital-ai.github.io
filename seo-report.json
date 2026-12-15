@@ -1,22 +1,7 @@
 {
-  "data": "2026-12-14",
-  "alterados": 9,
+  "data": "2026-12-15",
+  "alterados": 10,
   "changes": [
-    {
-      "id": "shp-003",
-      "antes": {
-        "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
-        "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
-        "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
-      },
-      "depois": {
-        "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
-        "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
-        "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada na",
-        "categoria": "gamer"
-      }
-    },
     {
       "id": "shp-001",
       "antes": {
@@ -48,6 +33,21 @@
       }
     },
     {
+      "id": "shp-003",
+      "antes": {
+        "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
+        "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
+        "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "gamer"
+      },
+      "depois": {
+        "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
+        "slug": "kit-teclado-e-mouse-gamer-mouse-teclado-teclado-semi-mecanico-mouse-gamer-3200dp",
+        "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada",
+        "categoria": "gamer"
+      }
+    },
+    {
       "id": "shp-004",
       "antes": {
         "seo_title": "Webcam EMEET C60E 4K Streaming USB Webcam Foco Automático 60 - Garimpo Digital AI",
@@ -65,45 +65,45 @@
     {
       "id": "shp-005",
       "antes": {
-        "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
-        "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
-        "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferênc - Garimpo Digital AI",
+        "slug": "gm-bear-webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam",
+        "descricao_curta": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada na Shopee, preço no Pix.",
         "categoria": "tech"
       },
       "depois": {
-        "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
-        "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
-        "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam —",
+        "seo_title": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferênc - Garimpo Digital AI",
+        "slug": "gm-bear-webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam",
+        "descricao_curta": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta",
         "categoria": "tech"
       }
     },
     {
       "id": "shp-006",
       "antes": {
-        "seo_title": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem F - Garimpo Digital AI",
-        "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
-        "descricao_curta": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
+        "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
+        "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta verificada na Shopee, preço no Pix.",
         "categoria": "gamer"
       },
       "depois": {
-        "seo_title": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem F - Garimpo Digital AI",
-        "slug": "2025-smartwatch-s9-ultra-smart-watch-always-on-display-sem-fio-carregamento-home",
-        "descricao_curta": "2025 SmartWatch S9 Ultra Smart Watch Always-on Display Sem Fio Carregamento Homens Mulheres Smartwatch Esportes —",
+        "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
+        "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
+        "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta",
         "categoria": "gamer"
       }
     },
     {
       "id": "shp-007",
       "antes": {
-        "seo_title": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo - Garimpo Digital AI",
-        "slug": "cabo-usb-c-carregador-celular-2-metros-longo-cumprido-turbo-100w-reforcado-nylon",
-        "descricao_curta": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo 100w Reforçado Nylon USB C Tipo C Dados Rápido Type C USBC — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootoo - Garimpo Digital AI",
+        "slug": "hmaston-tn920-caixinha-de-som-bluetooth-caixa-de-som-blootooth-caixa-de-som-blue",
+        "descricao_curta": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootooth Caixa De Som Bluetooth Portátil Caixa Som Caixa Bluetooth — oferta verificada na Shopee, preço no Pix.",
         "categoria": "tech"
       },
       "depois": {
-        "seo_title": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo - Garimpo Digital AI",
-        "slug": "cabo-usb-c-carregador-celular-2-metros-longo-cumprido-turbo-100w-reforcado-nylon",
-        "descricao_curta": "Cabo USB C Carregador Celular 2 Metros Longo Cumprido Turbo 100w Reforçado Nylon USB C Tipo C Dados Rápido Type C USBC",
+        "seo_title": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootoo - Garimpo Digital AI",
+        "slug": "hmaston-tn920-caixinha-de-som-bluetooth-caixa-de-som-blootooth-caixa-de-som-blue",
+        "descricao_curta": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootooth Caixa De Som Bluetooth Portátil Caixa Som Caixa",
         "categoria": "tech"
       }
     },
@@ -125,15 +125,30 @@
     {
       "id": "shp-010",
       "antes": {
-        "seo_title": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A5 - Garimpo Digital AI",
-        "slug": "cabo-usb-tipo-c-para-tipo-c-cabo-2-metros-duplo-usb-c-a50-a51-a53-a54-a70-a71-a7",
-        "descricao_curta": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A51 A53 A54 A70 A71 A73 A74 Cabo USB-C USB-C — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouv - Garimpo Digital AI",
+        "slug": "novo-pro-4-fones-de-ouvido-sem-fio-tws-fone-bluetooth-em-ouvido-pro4-para-xiaomi",
+        "descricao_curta": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouvido Pro4 para Xiaomi Lenovo Fones de Ouvido Sem Fio — oferta verificada na Shopee, preço no Pix.",
         "categoria": "tech"
       },
       "depois": {
-        "seo_title": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A5 - Garimpo Digital AI",
-        "slug": "cabo-usb-tipo-c-para-tipo-c-cabo-2-metros-duplo-usb-c-a50-a51-a53-a54-a70-a71-a7",
-        "descricao_curta": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A51 A53 A54 A70 A71 A73 A74 Cabo USB-C USB-C — oferta",
+        "seo_title": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouv - Garimpo Digital AI",
+        "slug": "novo-pro-4-fones-de-ouvido-sem-fio-tws-fone-bluetooth-em-ouvido-pro4-para-xiaomi",
+        "descricao_curta": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouvido Pro4 para Xiaomi Lenovo Fones de Ouvido Sem Fio —",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-008",
+      "antes": {
+        "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
+        "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
+        "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
+        "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
+        "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam —",
         "categoria": "tech"
       }
     }
