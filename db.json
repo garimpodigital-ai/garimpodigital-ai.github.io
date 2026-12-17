@@ -2,8 +2,8 @@
   "site": "Garimpo Digital AI",
   "site_url": "https://garimpodigital-ai.github.io/",
   "nicho": "Tech até R$ 10.000",
-  "atualizado_em": "2026-12-17T17:50:46.310Z",
-  "_aviso": "Produtos reais das APIs de Afiliados (Shopee productOfferV2, Lomadee, AliExpress, Awin) em 17/12/2026; preços e links das APIs, a verificar na página do produto (QA). Avaliações não informadas pelas APIs (0). Estoque não informado pelas APIs — verificar na página (em_estoque: true é uma assunção, não uma verificação). | DEV validou 10 produtos em 17/12/2026, 14:50:46. Links de afiliado reaproveitados do db anterior: 2 (0 = nenhum reaproveitado; links frescos do DEN mantidos).",
+  "atualizado_em": "2026-12-17T18:06:52.213Z",
+  "_aviso": "Produtos reais das APIs de Afiliados (Shopee productOfferV2, Lomadee, AliExpress, Awin) em 17/12/2026; preços e links das APIs, a verificar na página do produto (QA). Avaliações não informadas pelas APIs (0). Estoque não informado pelas APIs — verificar na página (em_estoque: true é uma assunção, não uma verificação). | DEV validou 10 produtos em 17/12/2026, 15:06:52. Links de afiliado reaproveitados do db anterior: 4 (0 = nenhum reaproveitado; links frescos do DEN mantidos).",
   "tendencias_google_br": [],
   "sem_video_real": true,
   "produtos": [
@@ -25,7 +25,7 @@
         "https://cf.shopee.com.br/file/sg-11134201-7rdyh-mcq2la26tnggc3"
       ],
       "link_afiliado": "https://s.shopee.com.br/3B9jjybD4d",
-      "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos —",
+      "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com F - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
@@ -48,13 +48,36 @@
         "https://cf.shopee.com.br/file/br-11134207-820l5-mn3oqkw8uj2c13"
       ],
       "link_afiliado": "https://s.shopee.com.br/4qI3dTvrR5",
-      "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada",
+      "descricao_curta": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânico + Mouse Gamer 3200dpi Rgb Led -H8 — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "kit teclado e mouse gamer mouse teclado Teclado Semi Mecânic - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
       "id": "shp-003",
+      "nome": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth",
+      "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-gamer-sem-fio-mouse-sem-fio-reca",
+      "categoria": "gamer",
+      "marketplace": "shopee",
+      "preco": 16.99,
+      "preco_antigo": 51.48,
+      "desconto_pct": 67,
+      "rating": 4.8,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-muxbuspwudj65e",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lm-muxbuspwudj65e"
+      ],
+      "link_afiliado": "https://s.shopee.com.br/9pgjblgDyj",
+      "descricao_curta": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fi - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "shp-004",
       "nome": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio",
       "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
       "categoria": "gamer",
@@ -65,37 +88,14 @@
       "rating": 5,
       "avaliacoes": 0,
       "em_estoque": true,
-      "destaque_home": true,
+      "destaque_home": false,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms0pc1fu3h8n78",
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-820l9-ms0pc1fu3h8n78"
       ],
       "link_afiliado": "https://s.shopee.com.br/1W1bfM8YCl",
-      "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta",
+      "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
-      "id": "shp-004",
-      "nome": "H‘Maston W69 Smartwatch Relogio Smartwatch Microwear Relógio Smartwatch Relógio Inteligente Smartwatch",
-      "slug": "h-maston-w69-smartwatch-relogio-smartwatch-microwear-relogio-smartwatch-relogio",
-      "categoria": "tech",
-      "marketplace": "shopee",
-      "preco": 129.99,
-      "preco_antigo": 393.91,
-      "desconto_pct": 67,
-      "rating": 5,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824ih-mprkex0ta424eb",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-824ih-mprkex0ta424eb"
-      ],
-      "link_afiliado": "https://s.shopee.com.br/3g66FL4lqa",
-      "descricao_curta": "H‘Maston W69 Smartwatch Relogio Smartwatch Microwear Relógio Smartwatch Relógio Inteligente Smartwatch — oferta",
-      "seo_title": "H‘Maston W69 Smartwatch Relogio Smartwatch Microwear Relógio - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
@@ -117,7 +117,7 @@
         "https://cf.shopee.com.br/file/br-11134207-7r98o-luc8cy8z9i0023"
       ],
       "link_afiliado": "https://s.shopee.com.br/2BHCbrQy7r",
-      "descricao_curta": "m10 fones de ouvido sem fio bluetooth-compatível fone de ouvido à prova dtwágua tws música esportes in-ear fone —",
+      "descricao_curta": "m10 fones de ouvido sem fio bluetooth-compatível fone de ouvido à prova dtwágua tws música esportes in-ear fone — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "m10 fones de ouvido sem fio bluetooth-compatível fone de ouv - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
@@ -147,93 +147,93 @@
     },
     {
       "id": "shp-007",
-      "nome": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 Ano de Garantia JBL",
-      "slug": "jbl-tune-730bt-fone-de-ouvido-bluetooth-branco-nf-1-ano-de-garantia-jbl",
+      "nome": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouvido Pro4 para Xiaomi Lenovo Fones de Ouvido Sem Fio",
+      "slug": "novo-pro-4-fones-de-ouvido-sem-fio-tws-fone-bluetooth-em-ouvido-pro4-para-xiaomi",
       "categoria": "tech",
       "marketplace": "shopee",
-      "preco": 355,
-      "preco_antigo": 355,
-      "desconto_pct": 0,
-      "rating": 5,
+      "preco": 45.57,
+      "preco_antigo": 67.01,
+      "desconto_pct": 32,
+      "rating": 4.7,
       "avaliacoes": 0,
       "em_estoque": true,
       "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-moh6rckn8rgm69",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134301-7rep3-m229eek18p4s89",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lw-moh6rckn8rgm69"
+        "https://cf.shopee.com.br/file/sg-11134301-7rep3-m229eek18p4s89"
       ],
-      "link_afiliado": "https://s.shopee.com.br/1CnsbMzY2",
-      "descricao_curta": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 Ano de Garantia JBL — oferta verificada na Shopee, preço",
-      "seo_title": "JBL Tune 730BT, Fone de Ouvido Bluetooth, Branco - NF + 1 An - Garimpo Digital AI",
+      "link_afiliado": "https://s.shopee.com.br/5qAaqQ4FhL",
+      "descricao_curta": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouvido Pro4 para Xiaomi Lenovo Fones de Ouvido Sem Fio — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "Novo Pro 4 Fones de Ouvido Sem Fio Tws Fone Bluetooth Em Ouv - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
-      "id": "shp-008",
-      "nome": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A51 A53 A54 A70 A71 A73 A74 Cabo USB-C USB-C",
-      "slug": "cabo-usb-tipo-c-para-tipo-c-cabo-2-metros-duplo-usb-c-a50-a51-a53-a54-a70-a71-a7",
+      "id": "lom-001",
+      "nome": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Frio PAC12FC – 220 Volts",
+      "slug": "ar-condicionado-split-hi-wall-inverter-philco-12000-btu-h-frio-pac12fc-220-volts",
       "categoria": "tech",
-      "marketplace": "shopee",
-      "preco": 21.9,
-      "preco_antigo": 35.9,
-      "desconto_pct": 39,
-      "rating": 4.8,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd60-m6o7o22ycxt5ca",
-      "imagens": [
-        "https://cf.shopee.com.br/file/sg-11134201-7rd60-m6o7o22ycxt5ca"
-      ],
-      "link_afiliado": "https://s.shopee.com.br/1gL1rfGiRj",
-      "descricao_curta": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A51 A53 A54 A70 A71 A73 A74 Cabo USB-C USB-C — oferta",
-      "seo_title": "Cabo Usb TIPO C PARA TIPO C Cabo 2 METROS Duplo Usb-c A50 A5 - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
-      "id": "shp-009",
-      "nome": "Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógio Inteligente 7 Pulseiras Smartwatch Bluetooth Relógio Digit",
-      "slug": "relogio-smartwatch-7-pulseiras-smartwatch-7-pulseiras-relogio-inteligente-7-puls",
-      "categoria": "tech",
-      "marketplace": "shopee",
-      "preco": 179.9,
-      "preco_antigo": 199.89,
-      "desconto_pct": 10,
+      "marketplace": "lomadee",
+      "preco": 2448,
+      "preco_antigo": 3138.46,
+      "desconto_pct": 22,
       "rating": 0,
       "avaliacoes": 0,
       "em_estoque": true,
       "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mq5aeqj0vwub92",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/246155/181038-600-auto.jpg.jpg?v=638911482684070000",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820mg-mq5aeqj0vwub92"
+        "https://friopecas.vteximg.com.br/arquivos/ids/246155/181038-600-auto.jpg.jpg?v=638911482684070000"
       ],
-      "link_afiliado": "https://s.shopee.com.br/W94TWP8zQ",
-      "descricao_curta": "Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógio Inteligente 7 Pulseiras Smartwatch Bluetooth Relógio",
-      "seo_title": "Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógi - Garimpo Digital AI",
+      "link_afiliado": "https://lmdee.link/072QEaHLHKiS?mdasc=site",
+      "descricao_curta": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Frio PAC12FC – 220 Volts — oferta verificada na Lomadee, preço no Pix.",
+      "seo_title": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Fr - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
-      "id": "shp-010",
-      "nome": "Fone De Ouvido JBL Sem Fio Wave Beam 2 Preto JBLWBEAM2BLK Lançamento Original Com Microfone Resistente à Água Grave JBL",
-      "slug": "fone-de-ouvido-jbl-sem-fio-wave-beam-2-preto-jblwbeam2blk-lancamento-original-co",
+      "id": "lom-002",
+      "nome": "Ar Condicionado Split Hi Wall Inverter Elgin Eco Dream 12000 BTU/h Quente e Frio 45HIQI12C2WA – 220 Volts",
+      "slug": "ar-condicionado-split-hi-wall-inverter-elgin-eco-dream-12000-btu-h-quente-e-frio",
       "categoria": "tech",
-      "marketplace": "shopee",
-      "preco": 348.39,
-      "preco_antigo": 362.91,
-      "desconto_pct": 4,
+      "marketplace": "lomadee",
+      "preco": 2818,
+      "preco_antigo": 3522.5,
+      "desconto_pct": 20,
       "rating": 0,
       "avaliacoes": 0,
       "em_estoque": true,
       "destaque_home": false,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mw5p2x70i70j66",
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232442/Split-Elgin.jpg?v=639075436747100000",
       "imagens": [
-        "https://cf.shopee.com.br/file/br-11134207-820lp-mw5p2x70i70j66"
+        "https://friopecas.vteximg.com.br/arquivos/ids/232442/Split-Elgin.jpg?v=639075436747100000"
       ],
-      "link_afiliado": "https://s.shopee.com.br/907cb8t84O",
-      "descricao_curta": "Fone De Ouvido JBL Sem Fio Wave Beam 2 Preto JBLWBEAM2BLK Lançamento Original Com Microfone Resistente à Água Grave JBL",
-      "seo_title": "Fone De Ouvido JBL Sem Fio Wave Beam 2 Preto JBLWBEAM2BLK La - Garimpo Digital AI",
+      "link_afiliado": "https://lmdee.link/2Amhod7alofq?mdasc=site",
+      "descricao_curta": "Ar Condicionado Split Hi Wall Inverter Elgin Eco Dream 12000 BTU/h Quente e Frio 45HIQI12C2WA – 220 Volts — oferta verificada na Lomadee, preço no Pix.",
+      "seo_title": "Ar Condicionado Split Hi Wall Inverter Elgin Eco Dream 12000 - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "lom-003",
+      "nome": "Ar Condicionado Split Hi Wall R32 LG Dual Inverter Voice +AI 18000 BTU/h Frio S3-Q18KL31B – 220 Volts",
+      "slug": "ar-condicionado-split-hi-wall-r32-lg-dual-inverter-voice-ai-18000-btu-h-frio-s3",
+      "categoria": "tech",
+      "marketplace": "lomadee",
+      "preco": 4018,
+      "preco_antigo": 5908.82,
+      "desconto_pct": 32,
+      "rating": 0,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": false,
+      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232017/kit.jpg?v=638911469777800000",
+      "imagens": [
+        "https://friopecas.vteximg.com.br/arquivos/ids/232017/kit.jpg?v=638911469777800000"
+      ],
+      "link_afiliado": "https://lmdee.link/NDvC3N7mfCQV?mdasc=site",
+      "descricao_curta": "Ar Condicionado Split Hi Wall R32 LG Dual Inverter Voice +AI 18000 BTU/h Frio S3-Q18KL31B – 220 Volts — oferta verificada na Lomadee, preço no Pix.",
+      "seo_title": "Ar Condicionado Split Hi Wall R32 LG Dual Inverter Voice +AI - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     }
@@ -249,9 +249,9 @@
       "shp-005",
       "shp-006",
       "shp-007",
-      "shp-008",
-      "shp-009",
-      "shp-010"
+      "lom-001",
+      "lom-002",
+      "lom-003"
     ],
     "ordem_publicada": [
       "shp-001",
@@ -261,11 +261,11 @@
       "shp-005",
       "shp-006",
       "shp-007",
-      "shp-008",
-      "shp-009",
-      "shp-010"
+      "lom-001",
+      "lom-002",
+      "lom-003"
     ],
     "exclusoes_aplicadas": [],
-    "hash_agregado": "57edbf84405867c63c6d7e12da095349d49f48042280b62eab80f62ec2922304"
+    "hash_agregado": "6165581e877e9e7159af972ec1cc644d6ce0885907b7158ff06a2f0e86d6db1a"
   }
 }
