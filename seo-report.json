@@ -1,49 +1,34 @@
 {
-  "data": "2026-12-19",
+  "data": "2026-12-20",
   "alterados": 6,
   "changes": [
     {
       "id": "shp-001",
       "antes": {
-        "seo_title": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com F - Garimpo Digital AI",
-        "slug": "i12-tws-branco-fone-xiaomi-de-ouvido-bluetooth-sem-fio-com-fones-estereo-intra-a",
-        "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Strea - Garimpo Digital AI",
+        "slug": "webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam-entrada",
+        "descricao_curta": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada na Shopee, preço no Pix.",
         "categoria": "tech"
       },
       "depois": {
-        "seo_title": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com F - Garimpo Digital AI",
-        "slug": "i12-tws-branco-fone-xiaomi-de-ouvido-bluetooth-sem-fio-com-fones-estereo-intra-a",
-        "descricao_curta": "i12 TWS branco Fone Xiaomi De Ouvido Bluetooth Sem Fio Com Fones Estéreo Intra-Auriculares Microfone Para Jogos —",
+        "seo_title": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Strea - Garimpo Digital AI",
+        "slug": "webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam-entrada",
+        "descricao_curta": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada",
         "categoria": "tech"
       }
     },
     {
-      "id": "shp-004",
+      "id": "shp-002",
       "antes": {
-        "seo_title": "Fone De Ouvido JBL Sem Fio Wave Beam 2 Preto JBLWBEAM2BLK La - Garimpo Digital AI",
-        "slug": "fone-de-ouvido-jbl-sem-fio-wave-beam-2-preto-jblwbeam2blk-lancamento-original-co",
-        "descricao_curta": "Fone De Ouvido JBL Sem Fio Wave Beam 2 Preto JBLWBEAM2BLK Lançamento Original Com Microfone Resistente à Água Grave JBL — oferta verificada na Shopee, preço no Pix.",
+        "seo_title": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferênc - Garimpo Digital AI",
+        "slug": "gm-bear-webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam",
+        "descricao_curta": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada na Shopee, preço no Pix.",
         "categoria": "tech"
       },
       "depois": {
-        "seo_title": "Fone De Ouvido JBL Sem Fio Wave Beam 2 Preto JBLWBEAM2BLK La - Garimpo Digital AI",
-        "slug": "fone-de-ouvido-jbl-sem-fio-wave-beam-2-preto-jblwbeam2blk-lancamento-original-co",
-        "descricao_curta": "Fone De Ouvido JBL Sem Fio Wave Beam 2 Preto JBLWBEAM2BLK Lançamento Original Com Microfone Resistente à Água Grave JBL",
-        "categoria": "tech"
-      }
-    },
-    {
-      "id": "lom-004",
-      "antes": {
-        "seo_title": "Ar Condicionado Split Inverter 12.000 Btus LG Dual Compact + - Garimpo Digital AI",
-        "slug": "ar-condicionado-split-inverter-12-000-btus-lg-dual-compact-ia-frio-s3-q12jaqal-2",
-        "descricao_curta": "Ar Condicionado Split Inverter 12.000 Btus LG Dual Compact +IA Frio S3-Q12JAQAL - 220 Volts — oferta verificada na Lomadee, preço no Pix.",
-        "categoria": "tech"
-      },
-      "depois": {
-        "seo_title": "Ar Condicionado Split Inverter 12.000 Btus LG Dual Compact + - Garimpo Digital AI",
-        "slug": "ar-condicionado-split-inverter-12-000-btus-lg-dual-compact-ia-frio-s3-q12jaqal-2",
-        "descricao_curta": "Ar Condicionado Split Inverter 12.000 Btus LG Dual Compact +IA Frio S3-Q12JAQAL - 220 Volts — oferta verificada",
+        "seo_title": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferênc - Garimpo Digital AI",
+        "slug": "gm-bear-webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam",
+        "descricao_curta": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta",
         "categoria": "tech"
       }
     },
@@ -59,6 +44,21 @@
         "seo_title": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Fr - Garimpo Digital AI",
         "slug": "ar-condicionado-split-hi-wall-inverter-philco-12000-btu-h-frio-pac12fc-220-volts",
         "descricao_curta": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Frio PAC12FC – 220 Volts — oferta verificada na Lomadee,",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-003",
+      "antes": {
+        "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
+        "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
+        "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
+        "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
+        "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam —",
         "categoria": "tech"
       }
     },
