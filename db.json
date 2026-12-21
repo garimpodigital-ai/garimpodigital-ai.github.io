@@ -2,8 +2,8 @@
   "site": "Garimpo Digital AI",
   "site_url": "https://garimpodigital-ai.github.io/",
   "nicho": "Tech até R$ 10.000",
-  "atualizado_em": "2026-12-20T17:32:24.665Z",
-  "_aviso": "Produtos reais das APIs de Afiliados (Shopee productOfferV2, Lomadee, AliExpress, Awin) em 20/12/2026; preços e links das APIs, a verificar na página do produto (QA). Avaliações não informadas pelas APIs (0). Estoque não informado pelas APIs — verificar na página (em_estoque: true é uma assunção, não uma verificação). | DEV validou 10 produtos em 20/12/2026, 14:32:24. Links de afiliado reaproveitados do db anterior: 3 (0 = nenhum reaproveitado; links frescos do DEN mantidos).",
+  "atualizado_em": "2026-12-21T02:32:00.142Z",
+  "_aviso": "Produtos reais das APIs de Afiliados (Shopee productOfferV2, Lomadee, AliExpress, Awin) em 20/12/2026; preços e links das APIs, a verificar na página do produto (QA). Avaliações não informadas pelas APIs (0). Estoque não informado pelas APIs — verificar na página (em_estoque: true é uma assunção, não uma verificação). | DEV validou 10 produtos em 20/12/2026, 23:32:00. Links de afiliado reaproveitados do db anterior: 1 (0 = nenhum reaproveitado; links frescos do DEN mantidos).",
   "tendencias_google_br": [],
   "sem_video_real": true,
   "produtos": [
@@ -25,13 +25,82 @@
         "https://cf.shopee.com.br/file/sg-11134201-7ratl-mabme1oxej7i39"
       ],
       "link_afiliado": "https://s.shopee.com.br/gSZRER1B8",
-      "descricao_curta": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada",
+      "descricao_curta": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Strea - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
       "id": "shp-002",
+      "nome": "H'MASTON AM57 Caixinha De Som Bluetooth Caixa De Som Bluetooth Portátil Som Caixa Bluetooth Caixa Som Caixa Bluetooth",
+      "slug": "h-maston-am57-caixinha-de-som-bluetooth-caixa-de-som-bluetooth-portatil-som-caix",
+      "categoria": "tech",
+      "marketplace": "shopee",
+      "preco": 67.99,
+      "preco_antigo": 199.97,
+      "desconto_pct": 66,
+      "rating": 4.9,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mrv2c7fd143o1b",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m0-mrv2c7fd143o1b"
+      ],
+      "link_afiliado": "https://s.shopee.com.br/BWJRN6Vj6",
+      "descricao_curta": "H'MASTON AM57 Caixinha De Som Bluetooth Caixa De Som Bluetooth Portátil Som Caixa Bluetooth Caixa Som Caixa Bluetooth — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "H'MASTON AM57 Caixinha De Som Bluetooth Caixa De Som Bluetoo - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "shp-003",
+      "nome": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootooth Caixa De Som Bluetooth Portátil Caixa Som Caixa Bluetooth",
+      "slug": "hmaston-tn920-caixinha-de-som-bluetooth-caixa-de-som-blootooth-caixa-de-som-blue",
+      "categoria": "tech",
+      "marketplace": "shopee",
+      "preco": 229.99,
+      "preco_antigo": 499.98,
+      "desconto_pct": 54,
+      "rating": 4.8,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": true,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mv73sdm8wf0g13",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820m7-mv73sdm8wf0g13"
+      ],
+      "link_afiliado": "https://s.shopee.com.br/50bZCFoSFm",
+      "descricao_curta": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootooth Caixa De Som Bluetooth Portátil Caixa Som Caixa Bluetooth — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootoo - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "shp-004",
+      "nome": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Bluetooth Caixinha De Som Bluetooth Caixa De Som Bluetooth",
+      "slug": "h-maston-h007-caixa-de-som-bluetooth-portatil-som-caixa-bluetooth-caixinha-de-so",
+      "categoria": "tech",
+      "marketplace": "shopee",
+      "preco": 49.99,
+      "preco_antigo": 89.27,
+      "desconto_pct": 44,
+      "rating": 4.6,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mrv18d999hxi1c",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lz-mrv18d999hxi1c"
+      ],
+      "link_afiliado": "https://s.shopee.com.br/2Lao1M2f6x",
+      "descricao_curta": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Bluetooth Caixinha De Som Bluetooth Caixa De Som Bluetooth — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Blue - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "shp-005",
       "nome": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone",
       "slug": "gm-bear-webcam-camera-full-hd-1080p-360-graus-videoconferencia-streamcam-web-cam",
       "categoria": "tech",
@@ -42,19 +111,42 @@
       "rating": 4.8,
       "avaliacoes": 0,
       "em_estoque": true,
-      "destaque_home": true,
+      "destaque_home": false,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhhf0tj6pn9d7c",
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-81z1k-mhhf0tj6pn9d7c"
       ],
       "link_afiliado": "https://s.shopee.com.br/5qAcQZenp9",
-      "descricao_curta": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta",
+      "descricao_curta": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada Usb Com Microfone — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "GM Bear Webcam Câmera Full Hd 1080p 360 Graus Videoconferênc - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
-      "id": "shp-004",
+      "id": "shp-006",
+      "nome": "H'maston TN43 Caixinha De Som Bluetooth Caixa De Som Bluetooth Portátil Caixa De Som Bluetooth Caixa Som Caixa Bluetooth",
+      "slug": "h-maston-tn43-caixinha-de-som-bluetooth-caixa-de-som-bluetooth-portatil-caixa-de",
+      "categoria": "tech",
+      "marketplace": "shopee",
+      "preco": 146.99,
+      "preco_antigo": 341.84,
+      "desconto_pct": 57,
+      "rating": 5,
+      "avaliacoes": 0,
+      "em_estoque": true,
+      "destaque_home": false,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mv2m3x8t3ytf3f",
+      "imagens": [
+        "https://cf.shopee.com.br/file/br-11134207-820lp-mv2m3x8t3ytf3f"
+      ],
+      "link_afiliado": "https://s.shopee.com.br/1CtF4C1i4",
+      "descricao_curta": "H'maston TN43 Caixinha De Som Bluetooth Caixa De Som Bluetooth Portátil Caixa De Som Bluetooth Caixa Som Caixa Bluetooth — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "H'maston TN43 Caixinha De Som Bluetooth Caixa De Som Bluetoo - Garimpo Digital AI",
+      "video_url": null,
+      "video_duracao_seg": null
+    },
+    {
+      "id": "shp-008",
       "nome": "Camera Hd 1080 P Webcam Web Cam Microfone Para Computador",
       "slug": "camera-hd-1080-p-webcam-web-cam-microfone-para-computador",
       "categoria": "tech",
@@ -77,7 +169,7 @@
       "video_duracao_seg": null
     },
     {
-      "id": "shp-005",
+      "id": "shp-009",
       "nome": "Web Cam 1080p Hd Webcam 78° Computador De Ângulo De Visão",
       "slug": "web-cam-1080p-hd-webcam-78-computador-de-angulo-de-visao",
       "categoria": "tech",
@@ -100,30 +192,30 @@
       "video_duracao_seg": null
     },
     {
-      "id": "lom-001",
-      "nome": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Frio PAC12FC – 220 Volts",
-      "slug": "ar-condicionado-split-hi-wall-inverter-philco-12000-btu-h-frio-pac12fc-220-volts",
+      "id": "shp-010",
+      "nome": "Mini caixa de som, caixa de som Bluetooth, H'Maston M10, caixa de som portátil, caixa de som sem fio, mini speaker, Blue",
+      "slug": "mini-caixa-de-som-caixa-de-som-bluetooth-h-maston-m10-caixa-de-som-portatil-caix",
       "categoria": "tech",
-      "marketplace": "lomadee",
-      "preco": 2448,
-      "preco_antigo": 3138.46,
-      "desconto_pct": 22,
+      "marketplace": "shopee",
+      "preco": 55,
+      "preco_antigo": 55,
+      "desconto_pct": 0,
       "rating": 0,
       "avaliacoes": 0,
       "em_estoque": true,
       "destaque_home": false,
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/246155/181038-600-auto.jpg.jpg?v=638911482684070000",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mrizvpdxj4skfb",
       "imagens": [
-        "https://friopecas.vteximg.com.br/arquivos/ids/246155/181038-600-auto.jpg.jpg?v=638911482684070000"
+        "https://cf.shopee.com.br/file/br-11134207-820mf-mrizvpdxj4skfb"
       ],
-      "link_afiliado": "https://lmdee.link/072QEaHLHKiS?mdasc=site",
-      "descricao_curta": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Frio PAC12FC – 220 Volts — oferta verificada na Lomadee,",
-      "seo_title": "Ar Condicionado Split Hi Wall Inverter Philco 12000 BTU/h Fr - Garimpo Digital AI",
+      "link_afiliado": "https://s.shopee.com.br/2VuEDfBJBh",
+      "descricao_curta": "Mini caixa de som, caixa de som Bluetooth, H'Maston M10, caixa de som portátil, caixa de som sem fio, mini speaker, Blue — oferta verificada na Shopee, preço no Pix.",
+      "seo_title": "Mini caixa de som, caixa de som Bluetooth, H'Maston M10, cai - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     },
     {
-      "id": "shp-003",
+      "id": "shp-007",
       "nome": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam",
       "slug": "obsbot-tiny-2-lite-4k-webcam-30fps-ptz-camera-ai-tracking-camera-ptz-camera-de-s",
       "categoria": "tech",
@@ -134,106 +226,14 @@
       "rating": 4.9,
       "avaliacoes": 0,
       "em_estoque": true,
-      "destaque_home": true,
+      "destaque_home": false,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbw6l82druc9a5",
       "imagens": [
         "https://cf.shopee.com.br/file/br-11134207-7r98o-mbw6l82druc9a5"
       ],
       "link_afiliado": "https://s.shopee.com.br/7pvgoFbWHb",
-      "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam —",
+      "descricao_curta": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câmera PTZ Câmera De Streaming Com NDI HDMI/USB-C/Webcam — oferta verificada na Shopee, preço no Pix.",
       "seo_title": "OBSBOT Tiny 2 Lite 4k Webcam 30fps Ptz Câmera Ai Tracking Câ - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
-      "id": "lom-002",
-      "nome": "Ar Condicionado Split Hi Wall Inverter Elgin Eco Dream 12000 BTU/h Quente e Frio 45HIQI12C2WA – 220 Volts",
-      "slug": "ar-condicionado-split-hi-wall-inverter-elgin-eco-dream-12000-btu-h-quente-e-frio",
-      "categoria": "tech",
-      "marketplace": "lomadee",
-      "preco": 2818,
-      "preco_antigo": 3522.5,
-      "desconto_pct": 20,
-      "rating": 0,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232442/Split-Elgin.jpg?v=639075436747100000",
-      "imagens": [
-        "https://friopecas.vteximg.com.br/arquivos/ids/232442/Split-Elgin.jpg?v=639075436747100000"
-      ],
-      "link_afiliado": "https://lmdee.link/2Amhod7alofq?mdasc=site",
-      "descricao_curta": "Ar Condicionado Split Hi Wall Inverter Elgin Eco Dream 12000 BTU/h Quente e Frio 45HIQI12C2WA – 220 Volts — oferta",
-      "seo_title": "Ar Condicionado Split Hi Wall Inverter Elgin Eco Dream 12000 - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
-      "id": "lom-003",
-      "nome": "Ar Condicionado Split Hi Wall R32 LG Dual Inverter Voice +AI 18000 BTU/h Frio S3-Q18KL31B – 220 Volts",
-      "slug": "ar-condicionado-split-hi-wall-r32-lg-dual-inverter-voice-ai-18000-btu-h-frio-s3",
-      "categoria": "tech",
-      "marketplace": "lomadee",
-      "preco": 4018,
-      "preco_antigo": 5908.82,
-      "desconto_pct": 32,
-      "rating": 0,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/232017/kit.jpg?v=638911469777800000",
-      "imagens": [
-        "https://friopecas.vteximg.com.br/arquivos/ids/232017/kit.jpg?v=638911469777800000"
-      ],
-      "link_afiliado": "https://lmdee.link/NDvC3N7mfCQV?mdasc=site",
-      "descricao_curta": "Ar Condicionado Split Hi Wall R32 LG Dual Inverter Voice +AI 18000 BTU/h Frio S3-Q18KL31B – 220 Volts — oferta",
-      "seo_title": "Ar Condicionado Split Hi Wall R32 LG Dual Inverter Voice +AI - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
-      "id": "lom-004",
-      "nome": "Cooktop Itatiaia 5 Bocas Essencial Preto - Bivolt",
-      "slug": "cooktop-itatiaia-5-bocas-essencial-preto-bivolt",
-      "categoria": "tech",
-      "marketplace": "lomadee",
-      "preco": 428,
-      "preco_antigo": 638.81,
-      "desconto_pct": 33,
-      "rating": 0,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/244648/158058.jpg?v=638941696710730000",
-      "imagens": [
-        "https://friopecas.vteximg.com.br/arquivos/ids/244648/158058.jpg?v=638941696710730000"
-      ],
-      "link_afiliado": "https://lmdee.link/TuBOGKHRu2rp?mdasc=site",
-      "descricao_curta": "Cooktop Itatiaia 5 Bocas Essencial Preto - Bivolt — oferta verificada na Lomadee, preço no Pix.",
-      "seo_title": "Cooktop Itatiaia 5 Bocas Essencial Preto - Bivolt - Garimpo Digital AI",
-      "video_url": null,
-      "video_duracao_seg": null
-    },
-    {
-      "id": "lom-005",
-      "nome": "Cervejeira Imbera 453 Litros Porta Sólida Padrão Preta CCV315 - 127 Volts",
-      "slug": "cervejeira-imbera-453-litros-porta-solida-padrao-preta-ccv315-127-volts",
-      "categoria": "tech",
-      "marketplace": "lomadee",
-      "preco": 5198,
-      "preco_antigo": 8383.87,
-      "desconto_pct": 38,
-      "rating": 0,
-      "avaliacoes": 0,
-      "em_estoque": true,
-      "destaque_home": false,
-      "imagem": "https://friopecas.vteximg.com.br/arquivos/ids/239873/ccv315-porta-solida-padrao-cervejeira-frontal.jpg.jpg?v=638835248045170000",
-      "imagens": [
-        "https://friopecas.vteximg.com.br/arquivos/ids/239873/ccv315-porta-solida-padrao-cervejeira-frontal.jpg.jpg?v=638835248045170000"
-      ],
-      "link_afiliado": "https://lmdee.link/AhHPFtooZzU5?mdasc=site",
-      "descricao_curta": "Cervejeira Imbera 453 Litros Porta Sólida Padrão Preta CCV315 - 127 Volts — oferta verificada na Lomadee, preço no Pix.",
-      "seo_title": "Cervejeira Imbera 453 Litros Porta Sólida Padrão Preta CCV31 - Garimpo Digital AI",
       "video_url": null,
       "video_duracao_seg": null
     }
@@ -247,25 +247,25 @@
       "shp-003",
       "shp-004",
       "shp-005",
-      "lom-001",
-      "lom-002",
-      "lom-003",
-      "lom-004",
-      "lom-005"
+      "shp-006",
+      "shp-007",
+      "shp-008",
+      "shp-009",
+      "shp-010"
     ],
     "ordem_publicada": [
       "shp-001",
       "shp-002",
+      "shp-003",
       "shp-004",
       "shp-005",
-      "lom-001",
-      "shp-003",
-      "lom-002",
-      "lom-003",
-      "lom-004",
-      "lom-005"
+      "shp-006",
+      "shp-008",
+      "shp-009",
+      "shp-010",
+      "shp-007"
     ],
     "exclusoes_aplicadas": [],
-    "hash_agregado": "0998815d650cddfc7c74cf6cc1ab0aa48689807aebcfb2dd81f12373c3896f13"
+    "hash_agregado": "32fc5d095e239d463ae40a42869c21f000f361bfa9d64a1a9847e719676e70e1"
   }
 }
