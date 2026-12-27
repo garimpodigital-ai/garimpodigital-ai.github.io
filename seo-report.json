@@ -1,54 +1,9 @@
 {
-  "data": "2026-12-26",
-  "alterados": 10,
+  "data": "2026-12-27",
+  "alterados": 8,
   "changes": [
     {
       "id": "shp-001",
-      "antes": {
-        "seo_title": "Fone De Ouvido Fone sem Fio Fone Gatinho Led Fone Bluetooth - Garimpo Digital AI",
-        "slug": "fone-de-ouvido-fone-sem-fio-fone-gatinho-led-fone-bluetooth-fone-criancas-fone-g",
-        "descricao_curta": "Fone De Ouvido Fone sem Fio Fone Gatinho Led Fone Bluetooth Fone Crianças Fone Gamer Headset Gamer — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
-      },
-      "depois": {
-        "seo_title": "Fone De Ouvido Fone sem Fio Fone Gatinho Led Fone Bluetooth - Garimpo Digital AI",
-        "slug": "fone-de-ouvido-fone-sem-fio-fone-gatinho-led-fone-bluetooth-fone-criancas-fone-g",
-        "descricao_curta": "Fone De Ouvido Fone sem Fio Fone Gatinho Led Fone Bluetooth Fone Crianças Fone Gamer Headset Gamer — oferta verificada",
-        "categoria": "gamer"
-      }
-    },
-    {
-      "id": "shp-002",
-      "antes": {
-        "seo_title": "Fone Bluetooth 5.4 – Sem Fios Alta Qualidade Fone De Ouvido - Garimpo Digital AI",
-        "slug": "fone-bluetooth-5-4-sem-fios-alta-qualidade-fone-de-ouvido-fone-ouvido-fone-sem-f",
-        "descricao_curta": "Fone Bluetooth 5.4 – Sem Fios Alta Qualidade Fone De Ouvido fone ouvido fone sem fio bluetooth headphone Fones 895B Tws — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "tech"
-      },
-      "depois": {
-        "seo_title": "Fone Bluetooth 5.4 – Sem Fios Alta Qualidade Fone De Ouvido - Garimpo Digital AI",
-        "slug": "fone-bluetooth-5-4-sem-fios-alta-qualidade-fone-de-ouvido-fone-ouvido-fone-sem-f",
-        "descricao_curta": "Fone Bluetooth 5.4 – Sem Fios Alta Qualidade Fone De Ouvido fone ouvido fone sem fio bluetooth headphone Fones 895B Tws",
-        "categoria": "tech"
-      }
-    },
-    {
-      "id": "shp-003",
-      "antes": {
-        "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
-        "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
-        "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
-      },
-      "depois": {
-        "seo_title": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Te - Garimpo Digital AI",
-        "slug": "h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi",
-        "descricao_curta": "H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio — oferta",
-        "categoria": "gamer"
-      }
-    },
-    {
-      "id": "shp-004",
       "antes": {
         "seo_title": "H'MASTON AM57 Caixinha De Som Bluetooth Caixa De Som Bluetoo - Garimpo Digital AI",
         "slug": "h-maston-am57-caixinha-de-som-bluetooth-caixa-de-som-bluetooth-portatil-som-caix",
@@ -63,37 +18,7 @@
       }
     },
     {
-      "id": "shp-005",
-      "antes": {
-        "seo_title": "Teclado Mecânico 75% Teclado Gamer Mecanico Computador PC Te - Garimpo Digital AI",
-        "slug": "teclado-mecanico-75-teclado-gamer-mecanico-computador-pc-teclado-gamer-sem-fio-t",
-        "descricao_curta": "Teclado Mecânico 75% Teclado Gamer Mecanico Computador PC Teclado Gamer Sem fio Titorion — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
-      },
-      "depois": {
-        "seo_title": "Teclado Mecânico 75% Teclado Gamer Mecanico Computador PC Te - Garimpo Digital AI",
-        "slug": "teclado-mecanico-75-teclado-gamer-mecanico-computador-pc-teclado-gamer-sem-fio-t",
-        "descricao_curta": "Teclado Mecânico 75% Teclado Gamer Mecanico Computador PC Teclado Gamer Sem fio Titorion — oferta verificada na Shopee,",
-        "categoria": "gamer"
-      }
-    },
-    {
-      "id": "shp-006",
-      "antes": {
-        "seo_title": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fi - Garimpo Digital AI",
-        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-gamer-sem-fio-mouse-sem-fio-reca",
-        "descricao_curta": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
-      },
-      "depois": {
-        "seo_title": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fi - Garimpo Digital AI",
-        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-gamer-sem-fio-mouse-sem-fio-reca",
-        "descricao_curta": "H‘MASTON MS17 Mouse Sem Fio Para Notebook Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Gamer 2.4G+Bluetooth —",
-        "categoria": "gamer"
-      }
-    },
-    {
-      "id": "shp-007",
+      "id": "shp-002",
       "antes": {
         "seo_title": "HMaston TN920 Caixinha De Som Bluetooth Caixa De Som Blootoo - Garimpo Digital AI",
         "slug": "hmaston-tn920-caixinha-de-som-bluetooth-caixa-de-som-blootooth-caixa-de-som-blue",
@@ -108,7 +33,7 @@
       }
     },
     {
-      "id": "shp-008",
+      "id": "shp-003",
       "antes": {
         "seo_title": "H'Maston H007 Caixa De Som Bluetooth Portátil Som Caixa Blue - Garimpo Digital AI",
         "slug": "h-maston-h007-caixa-de-som-bluetooth-portatil-som-caixa-bluetooth-caixinha-de-so",
@@ -123,7 +48,7 @@
       }
     },
     {
-      "id": "shp-009",
+      "id": "shp-004",
       "antes": {
         "seo_title": "H'maston TN43 Caixinha De Som Bluetooth Caixa De Som Bluetoo - Garimpo Digital AI",
         "slug": "h-maston-tn43-caixinha-de-som-bluetooth-caixa-de-som-bluetooth-portatil-caixa-de",
@@ -138,18 +63,63 @@
       }
     },
     {
-      "id": "shp-010",
+      "id": "shp-005",
       "antes": {
-        "seo_title": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mous - Garimpo Digital AI",
-        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-com-fio-mouse-gamer-sem-fio-mous",
-        "descricao_curta": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Bluetooth — oferta verificada na Shopee, preço no Pix.",
-        "categoria": "gamer"
+        "seo_title": "H‘Maston W69 Smartwatch Relogio Smartwatch Microwear Relógio - Garimpo Digital AI",
+        "slug": "h-maston-w69-smartwatch-relogio-smartwatch-microwear-relogio-smartwatch-relogio",
+        "descricao_curta": "H‘Maston W69 Smartwatch Relogio Smartwatch Microwear Relógio Smartwatch Relógio Inteligente Smartwatch — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
       },
       "depois": {
-        "seo_title": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mous - Garimpo Digital AI",
-        "slug": "h-maston-ms17-mouse-sem-fio-para-notebook-mouse-com-fio-mouse-gamer-sem-fio-mous",
-        "descricao_curta": "H'Maston MS17 Mouse Sem Fio Para Notebook Mouse Com Fio Mouse Gamer Sem Fio Mouse Sem Fio Recarregável Mouse Bluetooth",
-        "categoria": "gamer"
+        "seo_title": "H‘Maston W69 Smartwatch Relogio Smartwatch Microwear Relógio - Garimpo Digital AI",
+        "slug": "h-maston-w69-smartwatch-relogio-smartwatch-microwear-relogio-smartwatch-relogio",
+        "descricao_curta": "H‘Maston W69 Smartwatch Relogio Smartwatch Microwear Relógio Smartwatch Relógio Inteligente Smartwatch — oferta",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-006",
+      "antes": {
+        "seo_title": "Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógi - Garimpo Digital AI",
+        "slug": "relogio-smartwatch-7-pulseiras-smartwatch-7-pulseiras-relogio-inteligente-7-puls",
+        "descricao_curta": "Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógio Inteligente 7 Pulseiras Smartwatch Bluetooth Relógio Digit — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógi - Garimpo Digital AI",
+        "slug": "relogio-smartwatch-7-pulseiras-smartwatch-7-pulseiras-relogio-inteligente-7-puls",
+        "descricao_curta": "Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógio Inteligente 7 Pulseiras Smartwatch Bluetooth Relógio",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-008",
+      "antes": {
+        "seo_title": "H'Maston H12 Ultra SE Relógio Smartwatch Relogio Smartwatch - Garimpo Digital AI",
+        "slug": "h-maston-h12-ultra-se-relogio-smartwatch-relogio-smartwatch-microwear-smartwatch",
+        "descricao_curta": "H'Maston H12 Ultra SE Relógio Smartwatch Relogio Smartwatch Microwear Smartwatch Nfc Relógio Inteligente Smartwatch — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "H'Maston H12 Ultra SE Relógio Smartwatch Relogio Smartwatch - Garimpo Digital AI",
+        "slug": "h-maston-h12-ultra-se-relogio-smartwatch-relogio-smartwatch-microwear-smartwatch",
+        "descricao_curta": "H'Maston H12 Ultra SE Relógio Smartwatch Relogio Smartwatch Microwear Smartwatch Nfc Relógio Inteligente Smartwatch —",
+        "categoria": "tech"
+      }
+    },
+    {
+      "id": "shp-010",
+      "antes": {
+        "seo_title": "Mini caixa de som, caixa de som Bluetooth, H'Maston M10, cai - Garimpo Digital AI",
+        "slug": "mini-caixa-de-som-caixa-de-som-bluetooth-h-maston-m10-caixa-de-som-portatil-caix",
+        "descricao_curta": "Mini caixa de som, caixa de som Bluetooth, H'Maston M10, caixa de som portátil, caixa de som sem fio, mini speaker, Blue — oferta verificada na Shopee, preço no Pix.",
+        "categoria": "tech"
+      },
+      "depois": {
+        "seo_title": "Mini caixa de som, caixa de som Bluetooth, H'Maston M10, cai - Garimpo Digital AI",
+        "slug": "mini-caixa-de-som-caixa-de-som-bluetooth-h-maston-m10-caixa-de-som-portatil-caix",
+        "descricao_curta": "Mini caixa de som, caixa de som Bluetooth, H'Maston M10, caixa de som portátil, caixa de som sem fio, mini speaker,",
+        "categoria": "tech"
       }
     }
   ]
